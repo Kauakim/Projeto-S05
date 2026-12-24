@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1360" width="1440" height="1360">
+  <defs><style>
+    .wire-bg { fill: #f8fafc; }
+    .wire-surface { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-surface-subtle { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-bar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-url { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-box { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1.2; }
+    .skel-box-muted { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-avatar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1.5; }
+    .inatel-badge { fill: #003057; }
+    .inatel-btn-primary { fill: #003057; stroke: #003057; stroke-width: 1.5; }
+    .wire-btn { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-title { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; fill: #0f172a; }
+    .wire-subtitle { font-family: 'Inter', system-ui, sans-serif; font-weight: 500; fill: #475569; }
+    .wire-label { font-family: 'Inter', system-ui, sans-serif; font-weight: 600; fill: #334155; font-size: 12px; }
+    .wire-muted { font-family: 'Inter', system-ui, sans-serif; font-weight: 400; fill: #64748b; font-size: 11px; }
+    .wire-input { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.2; }
+    .wire-placeholder { font-family: 'Inter', system-ui, sans-serif; font-size: 12px; fill: #94a3b8; }
+    .wire-tag { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1; }
+    .wire-tag-text { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 600; fill: #475569; }
+</style></defs>
+  <rect width="1440" height="1360" fill="#f8fafc" />
+  
+    <g id="BrowserChrome">
+      <rect x="0" y="0" width="1440" height="40" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="20" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="36" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="52" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <rect x="180" y="8" width="1080" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <text x="720" y="24" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="11" fill="#64748b">https://portal.inatel.br/minha-conta/analise-linkedin • Tela 09 • Análise de Perfil LinkedIn</text>
+    </g>
+    
+  
+    <g id="Navbar" transform="translate(0, 40)">
+      <rect x="0" y="0" width="1440" height="64" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+      
+      <!-- Logo Institucional Inatel -->
+      <g id="LogoInatel" transform="translate(60, 14)">
+        <rect x="0" y="0" width="86" height="36" rx="4" fill="#003057" />
+        <text x="43" y="23" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-weight="800" fill="#ffffff" font-size="13">INATEL</text>
+      </g>
+
+      <!-- Abas Centrais -->
+      <g id="NavTabs" transform="translate(430, 14)">
+        <g transform="translate(0, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="160" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="0" width="5.5" height="5.5" rx="1" fill="#64748b" /><rect x="7.5" y="0" width="5.5" height="5.5" rx="1" fill="#64748b" /><rect x="0" y="7.5" width="5.5" height="5.5" rx="1" fill="#64748b" /><rect x="7.5" y="7.5" width="5.5" height="5.5" rx="1" fill="#64748b" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Painel Acadêmico</text>
+            </g></g><g transform="translate(172, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="95" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="3" width="14" height="10" rx="2" fill="none" stroke="#64748b" stroke-width="1.3" /><path d="M4 3 V1.5 C4 1 5 1 6 1 H8 C9 1 10 1 10 1.5 V3" fill="none" stroke="#64748b" stroke-width="1.3" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Vagas</text>
+            </g></g><g transform="translate(279, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="105" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="0" width="13" height="14" rx="2" fill="none" stroke="#64748b" stroke-width="1.3" /><line x1="3" y1="4" x2="10" y2="4" stroke="#64748b" stroke-width="1.2" /><line x1="3" y1="7" x2="10" y2="7" stroke="#64748b" stroke-width="1.2" /><line x1="3" y1="10" x2="7" y2="10" stroke="#64748b" stroke-width="1.2" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Notícias</text>
+            </g></g><g transform="translate(396, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="130" height="36" rx="8" fill="#f1f5f9" stroke="#003057" stroke-width="1.2" />
+              <g transform="translate(14, 11)"><circle cx="7" cy="4" r="3.2" fill="none" stroke="#003057" stroke-width="1.3" /><path d="M1 13.5 C1 10.5 3.5 9 7 9 C10.5 9 13 10.5 13 13.5" fill="none" stroke="#003057" stroke-width="1.3" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#003057">Minha Conta</text>
+            </g></g>
+      </g>
+
+      <!-- Ações Direitas: Tema + Status API + Botão Sair -->
+      <g id="NavRightActions" transform="translate(1170, 18)">
+        <!-- Tema Sol/Lua -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="54" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+          <circle cx="14" cy="14" r="7" fill="#003057" />
+          <circle cx="40" cy="14" r="6" fill="#cbd5e1" />
+        </g>
+        <!-- Status API: ON -->
+        <g transform="translate(64, 0)">
+          <rect x="0" y="0" width="86" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+          <circle cx="16" cy="14" r="4" fill="#10b981" />
+          <text x="28" y="18" font-family="'Inter', sans-serif" font-size="10.5" font-weight="700" fill="#334155">API: ON</text>
+        </g>
+        <!-- Botão Sair -->
+        <g transform="translate(160, 0)">
+          <rect x="0" y="0" width="54" height="28" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+          <text x="27" y="18" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#475569">Sair</text>
+        </g>
+      </g>
+    </g>
+    
+
+  <g transform="translate(60, 120)">
+    <!-- Sub-Navegação por Abas -->
+    <g id="AbasMinhaConta" transform="translate(0, 0)">
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+        <text x="110" y="24" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="12">Horas AC, CP &amp; Trilha</text>
+      </g>
+      <g transform="translate(230, 0)">
+        <rect x="0" y="0" width="210" height="38" rx="8" fill="#003057" stroke="#003057" stroke-width="1.5" />
+        <text x="105" y="24" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#ffffff" font-size="12">Análise LinkedIn</text>
+      </g>
+      <g transform="translate(450, 0)">
+        <rect x="0" y="0" width="170" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+        <text x="85" y="24" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="12">Dados Cadastrais</text>
+      </g>
+      <g transform="translate(630, 0)">
+        <rect x="0" y="0" width="180" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+        <text x="90" y="24" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="12">Segurança &amp; Senha</text>
+      </g>
+    </g>
+
+    <!-- Card Input LinkedIn -->
+    <g id="CardInputLinkedIn" transform="translate(0, 55)">
+      <rect x="0" y="0" width="1320" height="90" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+      <g transform="translate(25, 18)">
+        <text x="0" y="13" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Link do seu Perfil no LinkedIn *</text>
+        <rect x="0" y="20" width="1040" height="38" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+        <text x="14" y="44" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">https://www.linkedin.com/in/perfil-usuario</text>
+
+        <g id="BtnReanalisarPerfil" transform="translate(1060, 20)">
+          <rect x="0" y="0" width="200" height="38" rx="6" fill="#003057" stroke="#003057" stroke-width="1.5" />
+          <text x="100" y="24" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#ffffff" font-size="12">Reanalisar Perfil</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Grid: Preview Perfil + Score Card -->
+    <g id="GridAnaliseLinkedIn" transform="translate(0, 165)">
+      <!-- Coluna Esquerda: Preview Perfil -->
+      <g id="ColPreviewPerfil" transform="translate(0, 0)">
+        <rect x="0" y="0" width="820" height="660" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+
+        <!-- Banner de Capa Placeholder -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="820" height="135" rx="10" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1" />
+          <line x1="0" y1="0" x2="820" y2="135" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+          <line x1="0" y1="135" x2="820" y2="0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,4" />
+          <rect x="270" y="45" width="280" height="36" rx="6" fill="#1e293b" />
+          <text x="410" y="68" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#ffffff">NOME DO USUÁRIO • Cargo / Especialidade</text>
+        </g>
+
+        <!-- Avatar Circular -->
+        <g transform="translate(30, 95)">
+          <circle cx="45" cy="45" r="45" fill="#ffffff" stroke="#cbd5e1" stroke-width="3" />
+          <circle cx="45" cy="45" r="40" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" />
+          <text x="45" y="52" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="18">US</text>
+        </g>
+
+        <!-- Botões de Ação do Perfil -->
+        <g transform="translate(415, 148)">
+          <rect x="0" y="0" width="100" height="32" rx="16" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+          <text x="50" y="21" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">GitHub ↗</text>
+          
+          <rect x="112" y="0" width="110" height="32" rx="16" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+          <text x="167" y="21" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Portfólio ↗</text>
+          
+          <rect x="234" y="0" width="155" height="32" rx="16" fill="#003057" stroke="#003057" stroke-width="1.5" />
+          <text x="311" y="21" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#ffffff" font-size="11">Abrir LinkedIn ↗</text>
+        </g>
+
+        <!-- Informações do Usuário -->
+        <g transform="translate(30, 200)">
+          <g transform="translate(0, 0)">
+            <text x="0" y="22" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="20">Nome do Usuário</text>
+            <rect x="175" y="6" width="140" height="22" rx="11" fill="#ecfdf5" stroke="#a7f3d0" />
+            <text x="245" y="21" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#059669">Perfil Campeão</text>
+          </g>
+
+          <text x="0" y="54" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="12">Cargo Principal na Empresa / Especialidade e Formação Acadêmica...</text>
+          <text x="0" y="80" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Instituição de Ensino • Localidade, País</text>
+          <text x="0" y="104" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">0.000 seguidores • + de 500 conexões</text>
+
+          <!-- Seção Sobre -->
+          <g transform="translate(0, 126)">
+            <rect x="0" y="0" width="760" height="100" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+            <g transform="translate(18, 16)">
+              <text x="0" y="12" font-family="'Inter', sans-serif" fill="#64748b" font-size="9" font-weight="600">SEÇÃO SOBRE / RESUMO DO PERFIL</text>
+              <text x="724" y="12" text-anchor="end" font-family="'Inter', sans-serif" fill="#64748b" font-size="9">Prévia pública do LinkedIn</text>
+              <text x="0" y="38" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="11.5">Texto de apresentação profissional descrevendo formação acadêmica, experiências</text>
+              <text x="0" y="58" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">e principais objetivos de carreira e projetos desenvolvidos pelo usuário.</text>
+            </g>
+          </g>
+
+          <!-- Competências Extraídas -->
+          <g transform="translate(0, 252)">
+            <text x="0" y="14" font-family="'Inter', sans-serif" fill="#64748b" font-size="9" font-weight="600">COMPETÊNCIAS E TECNOLOGIAS EXTRAÍDAS DO PERFIL (8)</text>
+            <g transform="translate(0, 28)">
+              <rect x="0" y="0" width="90" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+              <text x="45" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="10">Competência 1</text>
+              
+              <rect x="98" y="0" width="90" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+              <text x="143" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="10">Competência 2</text>
+              
+              <rect x="196" y="0" width="90" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+              <text x="241" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="10">Competência 3</text>
+              
+              <rect x="294" y="0" width="90" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+              <text x="339" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="10">Competência 4</text>
+              
+              <rect x="392" y="0" width="90" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+              <text x="437" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="10">Competência 5</text>
+              
+              <rect x="490" y="0" width="90" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+              <text x="535" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="10">Competência 6</text>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- Coluna Direita: Score Card -->
+      <g id="ColScoreCard" transform="translate(845, 0)">
+        <rect x="0" y="0" width="475" height="660" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+        <g transform="translate(25, 25)">
+          <text x="0" y="14" font-family="'Inter', sans-serif" fill="#64748b" font-size="10" font-weight="600">ÍNDICE DE FORÇA DO PERFIL</text>
+          
+          <g transform="translate(0, 28)">
+            <text x="0" y="44" font-family="'Inter', sans-serif" font-weight="700" font-size="46" fill="#059669">00</text>
+            <text x="65" y="40" font-family="'Inter', sans-serif" fill="#64748b" font-size="16">/ 100 pts</text>
+            <rect x="0" y="56" width="425" height="8" rx="4" fill="#cbd5e1" />
+            <rect x="0" y="56" width="350" height="8" rx="4" fill="#059669" />
+          </g>
+
+          <g transform="translate(0, 126)">
+            <text x="0" y="14" font-family="'Inter', sans-serif" fill="#64748b" font-size="10" font-weight="600">COMPOSIÇÃO DA NOTA POR SEÇÃO</text>
+
+            <g transform="translate(0, 28)">
+              <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="12">Identidade, Links &amp; Rede</text>
+              <text x="425" y="14" text-anchor="end" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">00/20</text>
+              <rect x="0" y="24" width="425" height="5" rx="2.5" fill="#059669" />
+              <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Foto profissional, capa personalizada, links</text>
+            </g>
+
+            <g transform="translate(0, 90)">
+              <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="12">Headline &amp; Seção Sobre</text>
+              <text x="425" y="14" text-anchor="end" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">00/15</text>
+              <rect x="0" y="24" width="425" height="5" rx="2.5" fill="#059669" />
+              <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Apresentação e resumo extraídos do perfil</text>
+            </g>
+
+            <g transform="translate(0, 152)">
+              <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="12">Experiências &amp; Formação</text>
+              <text x="425" y="14" text-anchor="end" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">00/20</text>
+              <rect x="0" y="24" width="425" height="5" rx="2.5" fill="#003057" />
+              <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Histórico profissional e acadêmico</text>
+            </g>
+
+            <g transform="translate(0, 214)">
+              <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="12">Projetos &amp; Inovação</text>
+              <text x="425" y="14" text-anchor="end" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">00/15</text>
+              <rect x="0" y="24" width="425" height="5" rx="2.5" fill="#059669" />
+              <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Projetos e iniciativas documentadas</text>
+            </g>
+
+            <g transform="translate(0, 276)">
+              <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="12">Certificados, Cursos &amp; Idiomas</text>
+              <text x="425" y="14" text-anchor="end" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">00/15</text>
+              <rect x="0" y="24" width="425" height="5" rx="2.5" fill="#059669" />
+              <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Certificações, cursos e idiomas adicionados</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  
+    <g id="Footer" transform="translate(0, 1100)">
+      <rect x="0" y="0" width="1440" height="220" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+      
+      <!-- Coluna Esquerda: Marca e Endereço -->
+      <g transform="translate(60, 25)">
+        <rect x="0" y="0" width="90" height="30" rx="4" fill="#003057" />
+        <text x="45" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" fill="#ffffff" font-size="12">INATEL</text>
+        <text x="0" y="55" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Instituto Nacional de Telecomunicações - Inatel</text>
+        <text x="0" y="73" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Campus em Santa Rita do Sapucaí - MG - Brasil</text>
+        <text x="0" y="89" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Av. João de Camargo, 510 - Centro - 37536-001</text>
+        
+        <g transform="translate(0, 110)">
+          <text x="0" y="12" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Tel: +55 (35) 3471-9200</text>
+          <text x="0" y="28" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">WhatsApp: +55 (35) 99951-8800</text>
+        </g>
+        <g transform="translate(230, 95)">
+          <rect x="0" y="0" width="46" height="46" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+          <rect x="6" y="6" width="34" height="34" fill="#f1f5f9" />
+          <text x="23" y="26" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="9" font-weight="700">QR</text>
+        </g>
+      </g>
+
+      <!-- 3 Colunas de Links Oficiais -->
+      <g transform="translate(620, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Educação</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Vestibular</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Transferências</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Inatel Online - Cursos</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Mestrado e Doutorado</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Pós-graduação</text>
+      </g>
+
+      <g transform="translate(840, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Canais</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Blog</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Notícias</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Rádio Educativa</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">InaTalks</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Newsletter</text>
+      </g>
+
+      <g transform="translate(1060, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Acesse</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Imprensa</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Intranet</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Ouvidoria</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Carreiras</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Transparência</text>
+      </g>
+
+      <!-- Linha de Copyright Inferior (Espaçada e visível) -->
+      <g transform="translate(60, 185)">
+        <line x1="0" y1="0" x2="1320" y2="0" stroke="#e2e8f0" stroke-width="1" />
+        <text x="0" y="18" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Copyright © 2026 Inatel | Todos os direitos reservados.</text>
+        <text x="1320" y="18" text-anchor="end" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Política de Privacidade • Declaração de Cookies • Encarregado da LGPD • Mapa do Site</text>
+      </g>
+    </g>
+    
+</svg>

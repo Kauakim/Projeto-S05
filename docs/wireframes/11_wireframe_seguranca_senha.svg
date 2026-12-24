@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960">
+  <defs><style>
+    .wire-bg { fill: #f8fafc; }
+    .wire-surface { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-surface-subtle { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-bar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-url { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-box { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1.2; }
+    .skel-box-muted { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-avatar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1.5; }
+    .inatel-badge { fill: #003057; }
+    .inatel-btn-primary { fill: #003057; stroke: #003057; stroke-width: 1.5; }
+    .wire-btn { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-title { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; fill: #0f172a; }
+    .wire-subtitle { font-family: 'Inter', system-ui, sans-serif; font-weight: 500; fill: #475569; }
+    .wire-label { font-family: 'Inter', system-ui, sans-serif; font-weight: 600; fill: #334155; font-size: 12px; }
+    .wire-muted { font-family: 'Inter', system-ui, sans-serif; font-weight: 400; fill: #64748b; font-size: 11px; }
+    .wire-input { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.2; }
+    .wire-placeholder { font-family: 'Inter', system-ui, sans-serif; font-size: 12px; fill: #94a3b8; }
+    .wire-tag { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1; }
+    .wire-tag-text { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 600; fill: #475569; }
+</style></defs>
+  <rect width="1440" height="960" fill="#f8fafc" />
+  
+    <g id="BrowserChrome">
+      <rect x="0" y="0" width="1440" height="40" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="20" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="36" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="52" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <rect x="180" y="8" width="1080" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <text x="720" y="24" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="11" fill="#64748b">https://portal.inatel.br/minha-conta/seguranca • Tela 11 • Minha Conta / Segurança &amp; Senha</text>
+    </g>
+    
+  
+    <g id="Navbar" transform="translate(0, 40)">
+      <rect x="0" y="0" width="1440" height="64" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+      
+      <!-- Logo Institucional Inatel -->
+      <g id="LogoInatel" transform="translate(60, 14)">
+        <rect x="0" y="0" width="86" height="36" rx="4" fill="#003057" />
+        <text x="43" y="23" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-weight="800" fill="#ffffff" font-size="13">INATEL</text>
+      </g>
+
+      <!-- Abas Centrais -->
+      <g id="NavTabs" transform="translate(430, 14)">
+        <g transform="translate(0, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="160" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="0" width="5.5" height="5.5" rx="1" fill="#64748b" /><rect x="7.5" y="0" width="5.5" height="5.5" rx="1" fill="#64748b" /><rect x="0" y="7.5" width="5.5" height="5.5" rx="1" fill="#64748b" /><rect x="7.5" y="7.5" width="5.5" height="5.5" rx="1" fill="#64748b" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Painel Acadêmico</text>
+            </g></g><g transform="translate(172, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="95" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="3" width="14" height="10" rx="2" fill="none" stroke="#64748b" stroke-width="1.3" /><path d="M4 3 V1.5 C4 1 5 1 6 1 H8 C9 1 10 1 10 1.5 V3" fill="none" stroke="#64748b" stroke-width="1.3" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Vagas</text>
+            </g></g><g transform="translate(279, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="105" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="0" width="13" height="14" rx="2" fill="none" stroke="#64748b" stroke-width="1.3" /><line x1="3" y1="4" x2="10" y2="4" stroke="#64748b" stroke-width="1.2" /><line x1="3" y1="7" x2="10" y2="7" stroke="#64748b" stroke-width="1.2" /><line x1="3" y1="10" x2="7" y2="10" stroke="#64748b" stroke-width="1.2" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Notícias</text>
+            </g></g><g transform="translate(396, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="130" height="36" rx="8" fill="#f1f5f9" stroke="#003057" stroke-width="1.2" />
+              <g transform="translate(14, 11)"><circle cx="7" cy="4" r="3.2" fill="none" stroke="#003057" stroke-width="1.3" /><path d="M1 13.5 C1 10.5 3.5 9 7 9 C10.5 9 13 10.5 13 13.5" fill="none" stroke="#003057" stroke-width="1.3" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#003057">Minha Conta</text>
+            </g></g>
+      </g>
+
+      <!-- Ações Direitas: Tema + Status API + Botão Sair -->
+      <g id="NavRightActions" transform="translate(1170, 18)">
+        <!-- Tema Sol/Lua -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="54" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+          <circle cx="14" cy="14" r="7" fill="#003057" />
+          <circle cx="40" cy="14" r="6" fill="#cbd5e1" />
+        </g>
+        <!-- Status API: ON -->
+        <g transform="translate(64, 0)">
+          <rect x="0" y="0" width="86" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+          <circle cx="16" cy="14" r="4" fill="#10b981" />
+          <text x="28" y="18" font-family="'Inter', sans-serif" font-size="10.5" font-weight="700" fill="#334155">API: ON</text>
+        </g>
+        <!-- Botão Sair -->
+        <g transform="translate(160, 0)">
+          <rect x="0" y="0" width="54" height="28" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+          <text x="27" y="18" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#475569">Sair</text>
+        </g>
+      </g>
+    </g>
+    
+
+  <g transform="translate(60, 120)">
+    <!-- Sub-Navegação por Abas -->
+    <g id="AbasSegurancaSenha" transform="translate(0, 0)">
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="220" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+        <text x="110" y="24" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="12">Horas AC, CP &amp; Trilha</text>
+      </g>
+      <g transform="translate(230, 0)">
+        <rect x="0" y="0" width="210" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+        <text x="105" y="24" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="12">Análise LinkedIn</text>
+      </g>
+      <g transform="translate(450, 0)">
+        <rect x="0" y="0" width="170" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+        <text x="85" y="24" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="12">Dados Cadastrais</text>
+      </g>
+      <g transform="translate(630, 0)">
+        <rect x="0" y="0" width="180" height="38" rx="8" fill="#003057" stroke="#003057" stroke-width="1.5" />
+        <text x="90" y="24" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#ffffff" font-size="12">Segurança &amp; Senha</text>
+      </g>
+    </g>
+
+    <!-- 2 Cards Lado a Lado -->
+    <g transform="translate(0, 55)">
+      <!-- Card 1: Alteração de Senha -->
+      <g id="CardAlterarSenha" transform="translate(0, 0)">
+        <rect x="0" y="0" width="645" height="350" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+        <g transform="translate(30, 24)">
+          <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="16">Alterar Senha de Acesso</text>
+          <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11.5">Informe sua senha atual e escolha uma nova senha segura (min. 6 caracteres).</text>
+
+          <g transform="translate(0, 55)">
+            <text x="0" y="12" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Senha Atual *</text>
+            <rect x="0" y="18" width="585" height="36" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+            <text x="14" y="41" font-family="'Inter', sans-serif" font-size="13" fill="#94a3b8">••••••••</text>
+          </g>
+
+          <g transform="translate(0, 125)">
+            <g transform="translate(0, 0)">
+              <text x="0" y="12" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Nova Senha (min. 6) *</text>
+              <rect x="0" y="18" width="280" height="36" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+              <text x="14" y="41" font-family="'Inter', sans-serif" font-size="13" fill="#94a3b8">••••••••</text>
+            </g>
+            <g transform="translate(305, 0)">
+              <text x="0" y="12" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Confirmar Nova Senha *</text>
+              <rect x="0" y="18" width="280" height="36" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+              <text x="14" y="41" font-family="'Inter', sans-serif" font-size="13" fill="#94a3b8">••••••••</text>
+            </g>
+          </g>
+
+          <!-- Botão Atualizar Senha -->
+          <g id="BtnAtualizarSenha" transform="translate(385, 220)">
+            <rect x="0" y="0" width="200" height="40" rx="6" fill="#003057" stroke="#003057" stroke-width="1.5" />
+            <text x="100" y="25" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#ffffff" font-size="12">Atualizar Senha</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Card 2: Sessão & Privacidade -->
+      <g id="CardSessaoPrivacidade" transform="translate(675, 0)">
+        <rect x="0" y="0" width="645" height="350" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+        <g transform="translate(30, 24)">
+          <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="16">Sessão &amp; Privacidade</text>
+          <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11.5">Informações sobre o dispositivo conectado e dados de segurança da conta.</text>
+
+          <g transform="translate(0, 55)">
+            <rect x="0" y="0" width="585" height="135" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+            <g transform="translate(20, 20)">
+              <text x="0" y="14" font-family="'Inter', sans-serif" fill="#64748b" font-size="10.5">Usuário autenticado:</text>
+              <text x="0" y="34" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">usuario@inatel.br</text>
+              <text x="0" y="60" font-family="'Inter', sans-serif" fill="#64748b" font-size="10.5">Identificador de Acesso:</text>
+              <text x="0" y="80" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">Matrícula: 0000 • Status: Sessão Ativa</text>
+            </g>
+          </g>
+
+          <!-- Botão Encerrar Sessão -->
+          <g id="BtnLogoutDispositivo" transform="translate(0, 220)">
+            <rect x="0" y="0" width="585" height="40" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2" />
+            <text x="292" y="25" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#dc2626">Encerrar Sessão neste Dispositivo</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  
+    <g id="Footer" transform="translate(0, 700)">
+      <rect x="0" y="0" width="1440" height="220" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+      
+      <!-- Coluna Esquerda: Marca e Endereço -->
+      <g transform="translate(60, 25)">
+        <rect x="0" y="0" width="90" height="30" rx="4" fill="#003057" />
+        <text x="45" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" fill="#ffffff" font-size="12">INATEL</text>
+        <text x="0" y="55" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Instituto Nacional de Telecomunicações - Inatel</text>
+        <text x="0" y="73" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Campus em Santa Rita do Sapucaí - MG - Brasil</text>
+        <text x="0" y="89" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Av. João de Camargo, 510 - Centro - 37536-001</text>
+        
+        <g transform="translate(0, 110)">
+          <text x="0" y="12" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Tel: +55 (35) 3471-9200</text>
+          <text x="0" y="28" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">WhatsApp: +55 (35) 99951-8800</text>
+        </g>
+        <g transform="translate(230, 95)">
+          <rect x="0" y="0" width="46" height="46" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+          <rect x="6" y="6" width="34" height="34" fill="#f1f5f9" />
+          <text x="23" y="26" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="9" font-weight="700">QR</text>
+        </g>
+      </g>
+
+      <!-- 3 Colunas de Links Oficiais -->
+      <g transform="translate(620, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Educação</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Vestibular</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Transferências</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Inatel Online - Cursos</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Mestrado e Doutorado</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Pós-graduação</text>
+      </g>
+
+      <g transform="translate(840, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Canais</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Blog</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Notícias</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Rádio Educativa</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">InaTalks</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Newsletter</text>
+      </g>
+
+      <g transform="translate(1060, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Acesse</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Imprensa</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Intranet</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Ouvidoria</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Carreiras</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Transparência</text>
+      </g>
+
+      <!-- Linha de Copyright Inferior (Espaçada e visível) -->
+      <g transform="translate(60, 185)">
+        <line x1="0" y1="0" x2="1320" y2="0" stroke="#e2e8f0" stroke-width="1" />
+        <text x="0" y="18" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Copyright © 2026 Inatel | Todos os direitos reservados.</text>
+        <text x="1320" y="18" text-anchor="end" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Política de Privacidade • Declaração de Cookies • Encarregado da LGPD • Mapa do Site</text>
+      </g>
+    </g>
+    
+</svg>

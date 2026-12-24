@@ -1,0 +1,526 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1340" width="1440" height="1340">
+  <defs><style>
+    .wire-bg { fill: #f8fafc; }
+    .wire-surface { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-surface-subtle { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-bar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-url { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-box { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1.2; }
+    .skel-box-muted { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-avatar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1.5; }
+    .inatel-badge { fill: #003057; }
+    .inatel-btn-primary { fill: #003057; stroke: #003057; stroke-width: 1.5; }
+    .wire-btn { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-title { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; fill: #0f172a; }
+    .wire-subtitle { font-family: 'Inter', system-ui, sans-serif; font-weight: 500; fill: #475569; }
+    .wire-label { font-family: 'Inter', system-ui, sans-serif; font-weight: 600; fill: #334155; font-size: 12px; }
+    .wire-muted { font-family: 'Inter', system-ui, sans-serif; font-weight: 400; fill: #64748b; font-size: 11px; }
+    .wire-input { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.2; }
+    .wire-placeholder { font-family: 'Inter', system-ui, sans-serif; font-size: 12px; fill: #94a3b8; }
+    .wire-tag { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1; }
+    .wire-tag-text { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 600; fill: #475569; }
+</style></defs>
+  <rect width="1440" height="1340" fill="#f8fafc" />
+  
+    <g id="BrowserChrome">
+      <rect x="0" y="0" width="1440" height="40" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="20" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="36" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="52" cy="20" r="5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1" />
+      <rect x="180" y="8" width="1080" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <text x="720" y="24" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="11" fill="#64748b">https://portal.inatel.br/painel • Tela 03 • Painel Principal (Dashboard)</text>
+    </g>
+    
+  
+    <g id="Navbar" transform="translate(0, 40)">
+      <rect x="0" y="0" width="1440" height="64" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+      
+      <!-- Logo Institucional Inatel -->
+      <g id="LogoInatel" transform="translate(60, 14)">
+        <rect x="0" y="0" width="86" height="36" rx="4" fill="#003057" />
+        <text x="43" y="23" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-weight="800" fill="#ffffff" font-size="13">INATEL</text>
+      </g>
+
+      <!-- Abas Centrais -->
+      <g id="NavTabs" transform="translate(430, 14)">
+        <g transform="translate(0, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="160" height="36" rx="8" fill="#f1f5f9" stroke="#003057" stroke-width="1.2" />
+              <g transform="translate(14, 11)"><rect x="0" y="0" width="5.5" height="5.5" rx="1" fill="#003057" /><rect x="7.5" y="0" width="5.5" height="5.5" rx="1" fill="#003057" /><rect x="0" y="7.5" width="5.5" height="5.5" rx="1" fill="#003057" /><rect x="7.5" y="7.5" width="5.5" height="5.5" rx="1" fill="#003057" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#003057">Painel Acadêmico</text>
+            </g></g><g transform="translate(172, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="95" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="3" width="14" height="10" rx="2" fill="none" stroke="#64748b" stroke-width="1.3" /><path d="M4 3 V1.5 C4 1 5 1 6 1 H8 C9 1 10 1 10 1.5 V3" fill="none" stroke="#64748b" stroke-width="1.3" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Vagas</text>
+            </g></g><g transform="translate(279, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="105" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><rect x="0" y="0" width="13" height="14" rx="2" fill="none" stroke="#64748b" stroke-width="1.3" /><line x1="3" y1="4" x2="10" y2="4" stroke="#64748b" stroke-width="1.2" /><line x1="3" y1="7" x2="10" y2="7" stroke="#64748b" stroke-width="1.2" /><line x1="3" y1="10" x2="7" y2="10" stroke="#64748b" stroke-width="1.2" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Notícias</text>
+            </g></g><g transform="translate(396, 0)"><g transform="translate(0, 0)">
+              <rect x="0" y="0" width="130" height="36" rx="8" fill="transparent" stroke="none" />
+              <g transform="translate(14, 11)"><circle cx="7" cy="4" r="3.2" fill="none" stroke="#64748b" stroke-width="1.3" /><path d="M1 13.5 C1 10.5 3.5 9 7 9 C10.5 9 13 10.5 13 13.5" fill="none" stroke="#64748b" stroke-width="1.3" /></g>
+              <text x="36" y="23" font-family="'Inter', sans-serif" font-size="12" font-weight="500" fill="#64748b">Minha Conta</text>
+            </g></g>
+      </g>
+
+      <!-- Ações Direitas: Tema + Status API + Botão Sair -->
+      <g id="NavRightActions" transform="translate(1170, 18)">
+        <!-- Tema Sol/Lua -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="54" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+          <circle cx="14" cy="14" r="7" fill="#003057" />
+          <circle cx="40" cy="14" r="6" fill="#cbd5e1" />
+        </g>
+        <!-- Status API: ON -->
+        <g transform="translate(64, 0)">
+          <rect x="0" y="0" width="86" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+          <circle cx="16" cy="14" r="4" fill="#10b981" />
+          <text x="28" y="18" font-family="'Inter', sans-serif" font-size="10.5" font-weight="700" fill="#334155">API: ON</text>
+        </g>
+        <!-- Botão Sair -->
+        <g transform="translate(160, 0)">
+          <rect x="0" y="0" width="54" height="28" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+          <text x="27" y="18" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#475569">Sair</text>
+        </g>
+      </g>
+    </g>
+    
+
+  <g transform="translate(60, 120)">
+    <!-- Saudação e 4 KPIs -->
+    <g id="DashboardHero">
+      <rect x="0" y="0" width="1320" height="160" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+      <g transform="translate(30, 20)">
+        <text x="0" y="14" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Curso de Graduação • 1º Período   Matrícula: 0000</text>
+        <text x="0" y="44" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="22">Olá, Nome do Usuário!</text>
+        <text x="0" y="66" font-family="'Inter', sans-serif" fill="#64748b" font-size="11.5">Gerencie suas turmas, frequência, provas, notas e acompanhe o cumprimento das suas metas.</text>
+
+        <!-- 4 KPIs com barras de progresso -->
+        <g transform="translate(0, 85)">
+          <g transform="translate(0, 0)">
+            <rect x="0" y="0" width="295" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="14" y="20" font-family="'Inter', sans-serif" font-weight="700" fill="#003057" font-size="12">CRS (SEMESTRE): 00.0%</text>
+            <text x="14" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="9">Rendimento semestral</text>
+          </g>
+          <g transform="translate(315, 0)">
+            <rect x="0" y="0" width="295" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="14" y="20" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">HORAS AC: 000 / 000h</text>
+            <text x="14" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="9">00% concluído</text>
+          </g>
+          <g transform="translate(630, 0)">
+            <rect x="0" y="0" width="295" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="14" y="20" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">HORAS CP: 00 / 00h</text>
+            <text x="14" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="9">00% concluído</text>
+          </g>
+          <g transform="translate(945, 0)">
+            <rect x="0" y="0" width="315" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+            <text x="14" y="20" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="12">TRILHA: 00 / 00h</text>
+            <text x="14" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="9">00% concluído</text>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Barra de Filtros e Ações de Turmas -->
+    <g transform="translate(0, 185)">
+      <text x="0" y="20" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="16">Minhas Aulas, Turmas, Provas &amp; Notas</text>
+      
+      <!-- Botão Nova Disciplina -->
+      <g transform="translate(1110, 0)">
+        <rect x="0" y="0" width="210" height="34" rx="6" fill="#003057" stroke="#003057" stroke-width="1.5" />
+        <text x="105" y="21" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#ffffff" font-size="11.5">+ Nova Disciplina / Turma</text>
+      </g>
+
+      <!-- Pílulas de Dias da Semana -->
+      <g transform="translate(0, 36)">
+        <rect x="0" y="0" width="105" height="26" rx="13" fill="#003057" />
+        <text x="52" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#ffffff" font-size="10.5">Semana Toda</text>
+        
+        <rect x="115" y="0" width="75" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+        <text x="152" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#475569" font-size="10.5">Segunda</text>
+        
+        <rect x="200" y="0" width="65" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+        <text x="232" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#475569" font-size="10.5">Terça</text>
+        
+        <rect x="275" y="0" width="75" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+        <text x="312" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#475569" font-size="10.5">Quarta</text>
+        
+        <rect x="360" y="0" width="75" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+        <text x="397" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#475569" font-size="10.5">Quinta</text>
+        
+        <rect x="445" y="0" width="65" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+        <text x="477" y="17" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#475569" font-size="10.5">Sexta</text>
+      </g>
+    </g>
+
+    <!-- Grid de Disciplinas -->
+    <g transform="translate(0, 265)">
+      
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="425" height="265" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+          <g transform="translate(20, 16)">
+            <!-- Top Badges Row -->
+            <g transform="translate(0, 0)">
+              <rect x="0" y="0" width="190" height="22" rx="4" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+              <text x="95" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">DISC 1 • TURMA A • SEGUNDA</text>
+              
+              <rect x="280" y="0" width="105" height="22" rx="4" fill="#fee2e2" stroke="#fecaca" stroke-width="1" />
+              <text x="332" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">PROVA: DD/MM</text>
+            </g>
+
+            <!-- Título e Professor -->
+            <g transform="translate(0, 32)">
+              <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="14">DISC 1 - Disciplina 1</text>
+              <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Prof. Docente: Prof. Docente 1</text>
+              <text x="0" y="50" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Sala 01 • Segunda • 00:00 - 00:00</text>
+            </g>
+
+            <!-- Provas & Avaliações -->
+            <g transform="translate(0, 96)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#475569">PROVAS &amp; AVALIAÇÕES</text>
+              <g transform="translate(0, 16)">
+                <rect x="0" y="0" width="75" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="37" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">NP1: 00</text>
+                
+                <rect x="85" y="0" width="85" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="127" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">Trab.: 00</text>
+                
+                <rect x="180" y="0" width="105" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+                <text x="232" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#475569">NP2 (DD/MM)</text>
+              </g>
+            </g>
+
+            <!-- Desempenho e Botão -->
+            <g transform="translate(0, 155)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Desempenho: Ótimo desempenho</text>
+              <rect x="0" y="16" width="120" height="22" rx="11" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+              <text x="60" y="31" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#059669">NOTA: 00/100</text>
+
+              <!-- Botão Editar + Botão Excluir -->
+              <g transform="translate(0, 48)">
+                <rect x="0" y="0" width="345" height="32" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+                <text x="172" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Editar Turma, Provas &amp; Notas</text>
+                
+                <rect x="355" y="0" width="30" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+                <text x="370" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#64748b">x</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(450, 0)">
+          <rect x="0" y="0" width="425" height="265" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+          <g transform="translate(20, 16)">
+            <!-- Top Badges Row -->
+            <g transform="translate(0, 0)">
+              <rect x="0" y="0" width="190" height="22" rx="4" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+              <text x="95" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">DISC 2 • TURMA B • TERÇA</text>
+              
+              <rect x="280" y="0" width="105" height="22" rx="4" fill="#fee2e2" stroke="#fecaca" stroke-width="1" />
+              <text x="332" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">PROVA: DD/MM</text>
+            </g>
+
+            <!-- Título e Professor -->
+            <g transform="translate(0, 32)">
+              <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="14">DISC 2 - Disciplina 2</text>
+              <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Prof. Docente: Prof. Docente 2</text>
+              <text x="0" y="50" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Sala 02 • Terça • 00:00 - 00:00</text>
+            </g>
+
+            <!-- Provas & Avaliações -->
+            <g transform="translate(0, 96)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#475569">PROVAS &amp; AVALIAÇÕES</text>
+              <g transform="translate(0, 16)">
+                <rect x="0" y="0" width="75" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="37" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">NP1: 00</text>
+                
+                <rect x="85" y="0" width="85" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="127" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">Trab.: 00</text>
+                
+                <rect x="180" y="0" width="105" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+                <text x="232" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#475569">NP2 (DD/MM)</text>
+              </g>
+            </g>
+
+            <!-- Desempenho e Botão -->
+            <g transform="translate(0, 155)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Desempenho: Bom desempenho</text>
+              <rect x="0" y="16" width="120" height="22" rx="11" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+              <text x="60" y="31" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#059669">NOTA: 00/100</text>
+
+              <!-- Botão Editar + Botão Excluir -->
+              <g transform="translate(0, 48)">
+                <rect x="0" y="0" width="345" height="32" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+                <text x="172" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Editar Turma, Provas &amp; Notas</text>
+                
+                <rect x="355" y="0" width="30" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+                <text x="370" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#64748b">x</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(900, 0)">
+          <rect x="0" y="0" width="425" height="265" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+          <g transform="translate(20, 16)">
+            <!-- Top Badges Row -->
+            <g transform="translate(0, 0)">
+              <rect x="0" y="0" width="190" height="22" rx="4" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+              <text x="95" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">DISC 3 • TURMA C • QUARTA</text>
+              
+              <rect x="280" y="0" width="105" height="22" rx="4" fill="#fee2e2" stroke="#fecaca" stroke-width="1" />
+              <text x="332" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">PROVA: DD/MM</text>
+            </g>
+
+            <!-- Título e Professor -->
+            <g transform="translate(0, 32)">
+              <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="14">DISC 3 - Disciplina 3</text>
+              <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Prof. Docente: Prof. Docente 3</text>
+              <text x="0" y="50" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Sala 03 • Quarta • 00:00 - 00:00</text>
+            </g>
+
+            <!-- Provas & Avaliações -->
+            <g transform="translate(0, 96)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#475569">PROVAS &amp; AVALIAÇÕES</text>
+              <g transform="translate(0, 16)">
+                <rect x="0" y="0" width="75" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="37" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">NP1: 00</text>
+                
+                <rect x="85" y="0" width="85" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="127" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">Trab.: 00</text>
+                
+                <rect x="180" y="0" width="105" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+                <text x="232" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#475569">NP2 (DD/MM)</text>
+              </g>
+            </g>
+
+            <!-- Desempenho e Botão -->
+            <g transform="translate(0, 155)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Desempenho: Atenção (Exame)</text>
+              <rect x="0" y="16" width="120" height="22" rx="11" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+              <text x="60" y="31" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#059669">NOTA: 00/100</text>
+
+              <!-- Botão Editar + Botão Excluir -->
+              <g transform="translate(0, 48)">
+                <rect x="0" y="0" width="345" height="32" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+                <text x="172" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Editar Turma, Provas &amp; Notas</text>
+                
+                <rect x="355" y="0" width="30" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+                <text x="370" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#64748b">x</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(0, 285)">
+          <rect x="0" y="0" width="425" height="265" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+          <g transform="translate(20, 16)">
+            <!-- Top Badges Row -->
+            <g transform="translate(0, 0)">
+              <rect x="0" y="0" width="190" height="22" rx="4" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+              <text x="95" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">DISC 4 • TURMA D • QUINTA</text>
+              
+              <rect x="280" y="0" width="105" height="22" rx="4" fill="#fee2e2" stroke="#fecaca" stroke-width="1" />
+              <text x="332" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">PROVA: DD/MM</text>
+            </g>
+
+            <!-- Título e Professor -->
+            <g transform="translate(0, 32)">
+              <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="14">DISC 4 - Disciplina 4</text>
+              <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Prof. Docente: Prof. Docente 4</text>
+              <text x="0" y="50" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Sala 04 • Quinta • 00:00 - 00:00</text>
+            </g>
+
+            <!-- Provas & Avaliações -->
+            <g transform="translate(0, 96)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#475569">PROVAS &amp; AVALIAÇÕES</text>
+              <g transform="translate(0, 16)">
+                <rect x="0" y="0" width="75" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="37" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">NP1: 00</text>
+                
+                <rect x="85" y="0" width="85" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="127" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">Trab.: 00</text>
+                
+                <rect x="180" y="0" width="105" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+                <text x="232" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#475569">NP2 (DD/MM)</text>
+              </g>
+            </g>
+
+            <!-- Desempenho e Botão -->
+            <g transform="translate(0, 155)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Desempenho: Ótimo desempenho</text>
+              <rect x="0" y="16" width="120" height="22" rx="11" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+              <text x="60" y="31" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#059669">NOTA: 00/100</text>
+
+              <!-- Botão Editar + Botão Excluir -->
+              <g transform="translate(0, 48)">
+                <rect x="0" y="0" width="345" height="32" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+                <text x="172" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Editar Turma, Provas &amp; Notas</text>
+                
+                <rect x="355" y="0" width="30" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+                <text x="370" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#64748b">x</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(450, 285)">
+          <rect x="0" y="0" width="425" height="265" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+          <g transform="translate(20, 16)">
+            <!-- Top Badges Row -->
+            <g transform="translate(0, 0)">
+              <rect x="0" y="0" width="190" height="22" rx="4" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+              <text x="95" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">DISC 5 • TURMA E • SEXTA</text>
+              
+              <rect x="280" y="0" width="105" height="22" rx="4" fill="#fee2e2" stroke="#fecaca" stroke-width="1" />
+              <text x="332" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">PROVA: DD/MM</text>
+            </g>
+
+            <!-- Título e Professor -->
+            <g transform="translate(0, 32)">
+              <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="14">DISC 5 - Disciplina 5</text>
+              <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Prof. Docente: Prof. Docente 5</text>
+              <text x="0" y="50" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Sala 05 • Sexta • 00:00 - 00:00</text>
+            </g>
+
+            <!-- Provas & Avaliações -->
+            <g transform="translate(0, 96)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#475569">PROVAS &amp; AVALIAÇÕES</text>
+              <g transform="translate(0, 16)">
+                <rect x="0" y="0" width="75" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="37" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">NP1: 00</text>
+                
+                <rect x="85" y="0" width="85" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="127" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">Trab.: 00</text>
+                
+                <rect x="180" y="0" width="105" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+                <text x="232" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#475569">NP2 (DD/MM)</text>
+              </g>
+            </g>
+
+            <!-- Desempenho e Botão -->
+            <g transform="translate(0, 155)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Desempenho: Ótimo desempenho</text>
+              <rect x="0" y="16" width="120" height="22" rx="11" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+              <text x="60" y="31" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#059669">NOTA: 00/100</text>
+
+              <!-- Botão Editar + Botão Excluir -->
+              <g transform="translate(0, 48)">
+                <rect x="0" y="0" width="345" height="32" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+                <text x="172" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Editar Turma, Provas &amp; Notas</text>
+                
+                <rect x="355" y="0" width="30" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+                <text x="370" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#64748b">x</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(900, 285)">
+          <rect x="0" y="0" width="425" height="265" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+          <g transform="translate(20, 16)">
+            <!-- Top Badges Row -->
+            <g transform="translate(0, 0)">
+              <rect x="0" y="0" width="190" height="22" rx="4" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+              <text x="95" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#0369a1">DISC 6 • TURMA F • SÁBADO</text>
+              
+              <rect x="280" y="0" width="105" height="22" rx="4" fill="#fee2e2" stroke="#fecaca" stroke-width="1" />
+              <text x="332" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" fill="#dc2626">PROVA: DD/MM</text>
+            </g>
+
+            <!-- Título e Professor -->
+            <g transform="translate(0, 32)">
+              <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="14">DISC 6 - Disciplina 6</text>
+              <text x="0" y="34" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Prof. Docente: Prof. Docente 6</text>
+              <text x="0" y="50" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Sala 06 • Horário Semanal • 00:00 - 00:00</text>
+            </g>
+
+            <!-- Provas & Avaliações -->
+            <g transform="translate(0, 96)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#475569">PROVAS &amp; AVALIAÇÕES</text>
+              <g transform="translate(0, 16)">
+                <rect x="0" y="0" width="75" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="37" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">NP1: 00</text>
+                
+                <rect x="85" y="0" width="85" height="22" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+                <text x="127" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#059669">Trab.: 00</text>
+                
+                <rect x="180" y="0" width="105" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+                <text x="232" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#475569">NP2 (DD/MM)</text>
+              </g>
+            </g>
+
+            <!-- Desempenho e Botão -->
+            <g transform="translate(0, 155)">
+              <text x="0" y="10" font-family="'Inter', sans-serif" fill="#64748b" font-size="9.5">Desempenho: Ótimo desempenho</text>
+              <rect x="0" y="16" width="120" height="22" rx="11" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+              <text x="60" y="31" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#059669">NOTA: 00/100</text>
+
+              <!-- Botão Editar + Botão Excluir -->
+              <g transform="translate(0, 48)">
+                <rect x="0" y="0" width="345" height="32" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5" />
+                <text x="172" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Editar Turma, Provas &amp; Notas</text>
+                
+                <rect x="355" y="0" width="30" height="32" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+                <text x="370" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" fill="#64748b">x</text>
+              </g>
+            </g>
+          </g>
+        </g>
+    </g>
+  </g>
+
+  
+    <g id="Footer" transform="translate(0, 1100)">
+      <rect x="0" y="0" width="1440" height="220" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+      
+      <!-- Coluna Esquerda: Marca e Endereço -->
+      <g transform="translate(60, 25)">
+        <rect x="0" y="0" width="90" height="30" rx="4" fill="#003057" />
+        <text x="45" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" fill="#ffffff" font-size="12">INATEL</text>
+        <text x="0" y="55" font-family="'Inter', sans-serif" font-weight="600" fill="#334155" font-size="11">Instituto Nacional de Telecomunicações - Inatel</text>
+        <text x="0" y="73" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Campus em Santa Rita do Sapucaí - MG - Brasil</text>
+        <text x="0" y="89" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Av. João de Camargo, 510 - Centro - 37536-001</text>
+        
+        <g transform="translate(0, 110)">
+          <text x="0" y="12" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Tel: +55 (35) 3471-9200</text>
+          <text x="0" y="28" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">WhatsApp: +55 (35) 99951-8800</text>
+        </g>
+        <g transform="translate(230, 95)">
+          <rect x="0" y="0" width="46" height="46" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+          <rect x="6" y="6" width="34" height="34" fill="#f1f5f9" />
+          <text x="23" y="26" text-anchor="middle" font-family="'Inter', sans-serif" fill="#64748b" font-size="9" font-weight="700">QR</text>
+        </g>
+      </g>
+
+      <!-- 3 Colunas de Links Oficiais -->
+      <g transform="translate(620, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Educação</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Vestibular</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Transferências</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Inatel Online - Cursos</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Mestrado e Doutorado</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Pós-graduação</text>
+      </g>
+
+      <g transform="translate(840, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Canais</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Blog</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Notícias</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Rádio Educativa</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">InaTalks</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Newsletter</text>
+      </g>
+
+      <g transform="translate(1060, 30)">
+        <text x="0" y="16" font-family="'Inter', sans-serif" font-weight="700" fill="#0f172a" font-size="13">Acesse</text>
+        <text x="0" y="42" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Imprensa</text>
+        <text x="0" y="64" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Intranet</text>
+        <text x="0" y="86" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Ouvidoria</text>
+        <text x="0" y="108" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Carreiras</text>
+        <text x="0" y="130" font-family="'Inter', sans-serif" fill="#64748b" font-size="11">Transparência</text>
+      </g>
+
+      <!-- Linha de Copyright Inferior (Espaçada e visível) -->
+      <g transform="translate(60, 185)">
+        <line x1="0" y1="0" x2="1320" y2="0" stroke="#e2e8f0" stroke-width="1" />
+        <text x="0" y="18" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Copyright © 2026 Inatel | Todos os direitos reservados.</text>
+        <text x="1320" y="18" text-anchor="end" font-family="'Inter', sans-serif" fill="#64748b" font-size="10">Política de Privacidade • Declaração de Cookies • Encarregado da LGPD • Mapa do Site</text>
+      </g>
+    </g>
+    
+</svg>

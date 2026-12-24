@@ -1,0 +1,706 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3200 2400" width="3200" height="2400">
+  <defs>
+    <style>
+      
+    .wire-bg { fill: #f8fafc; }
+    .wire-surface { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-surface-subtle { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-bar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1; }
+    .wire-window-url { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-box { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1.2; }
+    .skel-box-muted { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 1; }
+    .skel-avatar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1.5; }
+    .inatel-badge { fill: #003057; }
+    .inatel-btn-primary { fill: #003057; stroke: #003057; stroke-width: 1.5; }
+    .wire-btn { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; }
+    .wire-title { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; fill: #0f172a; }
+    .wire-subtitle { font-family: 'Inter', system-ui, sans-serif; font-weight: 500; fill: #475569; }
+    .wire-label { font-family: 'Inter', system-ui, sans-serif; font-weight: 600; fill: #334155; font-size: 12px; }
+    .wire-muted { font-family: 'Inter', system-ui, sans-serif; font-weight: 400; fill: #64748b; font-size: 11px; }
+    .wire-input { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.2; }
+    .wire-placeholder { font-family: 'Inter', system-ui, sans-serif; font-size: 12px; fill: #94a3b8; }
+    .wire-tag { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1; }
+    .wire-tag-text { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 600; fill: #475569; }
+
+      .flow-frame { fill: #ffffff; stroke: #475569; stroke-width: 2; rx: 12px; }
+      .flow-header-title { font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 800; fill: #0f172a; }
+      .flow-header-sub { font-family: 'Inter', system-ui, sans-serif; font-size: 13px; font-weight: 500; fill: #64748b; }
+      .screen-title { font-family: 'Inter', system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #1e293b; }
+      .screen-sub { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; fill: #64748b; }
+      .flow-arrow { stroke: #003057; stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .flow-arrow-dashed { stroke: #64748b; stroke-width: 2; stroke-dasharray: 6,4; fill: none; }
+      .flow-label-bg { fill: #ffffff; stroke: #003057; stroke-width: 1.2; rx: 6px; }
+      .flow-label-text { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 700; fill: #003057; }
+    </style>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#003057" />
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect width="3200" height="2400" fill="#f8fafc" />
+
+  <!-- Cabeçalho Principal do Diagrama -->
+  <g id="DiagramHeader" transform="translate(80, 45)">
+    <rect x="0" y="0" width="130" height="42" rx="6" fill="#003057" />
+    <text x="65" y="27" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" fill="#ffffff" font-size="16">INATEL</text>
+    <g transform="translate(150, 0)">
+      <text x="0" y="22" class="flow-header-title">PORTAL ACADÊMICO INATEL • MAPA DE FLUXO &amp; WIREFRAMES (S05)</text>
+      <text x="0" y="40" class="flow-header-sub">Disciplina: S05 - Interface Homem-Máquina (IHM) • Visão Geral das 11 Telas Estruturais com Conexões de Fluxo</text>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- LINHA 1 (Y = 160): AUTENTICAÇÃO E DASHBOARD                      -->
+  <!-- ================================================================= -->
+
+  <!-- TELA 01: LOGIN -->
+  <g id="Node_01_Login" transform="translate(100, 160)">
+    <text x="260" y="-14" text-anchor="middle" class="screen-title">01 • Log In</text>
+    <rect x="0" y="0" width="520" height="450" class="flow-frame" />
+    
+    <!-- Painel esquerdo -->
+    <rect x="0" y="0" width="210" height="450" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+    <g transform="translate(15, 25)">
+      <rect x="0" y="0" width="60" height="22" rx="3" fill="#003057" />
+      <text x="30" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" fill="#ffffff" font-size="9">INATEL</text>
+      <rect x="0" y="45" width="175" height="18" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <text x="10" y="57" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Santa Rita • Vale Eletrônica</text>
+      <text x="0" y="95" font-family="'Inter', sans-serif" font-weight="700" font-size="11" fill="#0f172a">Sua vida acadêmica</text>
+      <text x="0" y="110" font-family="'Inter', sans-serif" font-weight="700" font-size="11" fill="#0f172a">e carreira conectadas.</text>
+      <!-- Cards mini com ícones vetorizados limpos -->
+      <g transform="translate(0, 140)">
+        <rect x="0" y="0" width="180" height="32" rx="4" fill="#ffffff" stroke="#cbd5e1" />
+        <rect x="8" y="8" width="16" height="16" rx="2" fill="#f1f5f9" stroke="#cbd5e1" />
+        <rect x="12" y="12" width="3.5" height="3.5" rx="0.5" fill="#003057" />
+        <rect x="17" y="12" width="3.5" height="3.5" rx="0.5" fill="#003057" />
+        <rect x="12" y="17" width="3.5" height="3.5" rx="0.5" fill="#003057" />
+        <rect x="17" y="17" width="3.5" height="3.5" rx="0.5" fill="#003057" />
+        <text x="30" y="20" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#334155">Grade, Faltas &amp; Notas</text>
+      </g>
+      <g transform="translate(0, 180)">
+        <rect x="0" y="0" width="180" height="32" rx="4" fill="#ffffff" stroke="#cbd5e1" />
+        <rect x="8" y="8" width="16" height="16" rx="2" fill="#f1f5f9" stroke="#cbd5e1" />
+        <rect x="11" y="14" width="10" height="7" rx="1" fill="none" stroke="#003057" stroke-width="1" />
+        <path d="M14 14 V12.5 C14 12 14.5 12 15 12 H17 C17.5 12 18 12 18 12.5 V14" fill="none" stroke="#003057" stroke-width="1" />
+        <text x="30" y="20" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#334155">Vagas &amp; Notícias</text>
+      </g>
+      <g transform="translate(0, 220)">
+        <rect x="0" y="0" width="180" height="32" rx="4" fill="#ffffff" stroke="#cbd5e1" />
+        <rect x="8" y="8" width="16" height="16" rx="2" fill="#f1f5f9" stroke="#cbd5e1" />
+        <circle cx="16" cy="14" r="2.5" fill="none" stroke="#003057" stroke-width="1" />
+        <path d="M12 21 C12 18.5 13.5 17.5 16 17.5 C18.5 17.5 20 18.5 20 21" fill="none" stroke="#003057" stroke-width="1" />
+        <text x="30" y="20" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#334155">Gestão da Conta</text>
+      </g>
+    </g>
+
+    <!-- Formulário direito -->
+    <g transform="translate(235, 35)">
+      <text x="135" y="20" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" font-size="14" fill="#0f172a">Acessar Portal</text>
+      <rect x="15" y="45" width="240" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
+      <rect x="17" y="47" width="115" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="75" y="63" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#003057">Entrar</text>
+      <text x="185" y="63" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#64748b">Criar Conta</text>
+
+      <rect x="15" y="90" width="240" height="225" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+      <text x="25" y="112" font-family="'Inter', sans-serif" font-size="8.5" fill="#334155">E-mail ou Matrícula</text>
+      <rect x="25" y="118" width="220" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" />
+      <text x="32" y="135" font-family="'Inter', sans-serif" font-size="8.5" fill="#94a3b8">usuario@inatel.br</text>
+
+      <text x="25" y="160" font-family="'Inter', sans-serif" font-size="8.5" fill="#334155">Senha</text>
+      <rect x="25" y="166" width="220" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" />
+      <text x="32" y="183" font-family="'Inter', sans-serif" font-size="9" fill="#94a3b8">••••••••</text>
+
+      <rect x="25" y="205" width="220" height="30" rx="5" fill="#003057" stroke="#003057" />
+      <text x="135" y="224" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#ffffff">Entrar no Portal</text>
+      
+      <!-- Test account 2 lines + button on right (ZERO OVERLAP) -->
+      <g transform="translate(25, 252)">
+        <text x="0" y="10" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Conta padrão de teste:</text>
+        <text x="0" y="22" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Matrícula 0000 • Senha teste</text>
+        <g transform="translate(155, 3)">
+          <rect x="0" y="0" width="65" height="20" rx="3" fill="#ffffff" stroke="#64748b" />
+          <text x="32.5" y="14" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#334155">Preencher</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- TELA 02: CADASTRO -->
+  <g id="Node_02_Registro" transform="translate(760, 160)">
+    <text x="260" y="-14" text-anchor="middle" class="screen-title">02 • Sign Up / Cadastro</text>
+    <rect x="0" y="0" width="520" height="450" class="flow-frame" />
+
+    <rect x="0" y="0" width="180" height="450" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+    <g transform="translate(15, 25)">
+      <rect x="0" y="0" width="60" height="22" rx="3" fill="#003057" />
+      <text x="30" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" fill="#ffffff" font-size="9">INATEL</text>
+      <text x="0" y="65" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#0f172a">Criar Conta</text>
+      <text x="0" y="80" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#0f172a">Acadêmica</text>
+    </g>
+
+    <g transform="translate(200, 30)">
+      <text x="145" y="18" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" font-size="13" fill="#0f172a">Criar Conta Acadêmica</text>
+      <rect x="15" y="35" width="270" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
+      <text x="75" y="53" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#64748b">Entrar</text>
+      <rect x="140" y="37" width="140" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="210" y="53" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#003057">Criar Conta</text>
+
+      <rect x="15" y="75" width="270" height="330" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+      <g transform="translate(25, 88)">
+        <text x="0" y="10" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Nome Completo *</text>
+        <rect x="0" y="14" width="250" height="22" rx="3" fill="#ffffff" stroke="#94a3b8" />
+        <text x="8" y="29" font-family="'Inter', sans-serif" font-size="7.5" fill="#94a3b8">Ex: Nome Completo</text>
+
+        <text x="0" y="50" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Matrícula &amp; Período *</text>
+        <rect x="0" y="54" width="120" height="22" rx="3" fill="#ffffff" stroke="#94a3b8" />
+        <rect x="130" y="54" width="120" height="22" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+        <text x="0" y="90" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Curso *</text>
+        <rect x="0" y="94" width="250" height="22" rx="3" fill="#ffffff" stroke="#94a3b8" />
+        <text x="8" y="109" font-family="'Inter', sans-serif" font-size="7.5" fill="#003057">Curso de Graduação</text>
+
+        <text x="0" y="130" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">E-mail Institucional *</text>
+        <rect x="0" y="134" width="250" height="22" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+        <text x="0" y="170" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Senha &amp; Confirmar *</text>
+        <rect x="0" y="174" width="120" height="22" rx="3" fill="#ffffff" stroke="#94a3b8" />
+        <rect x="130" y="174" width="120" height="22" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+        <rect x="0" y="220" width="250" height="28" rx="4" fill="#003057" stroke="#003057" />
+        <text x="125" y="238" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" font-weight="600" fill="#ffffff">Cadastrar e Acessar</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- TELA 03: DASHBOARD -->
+  <g id="Node_03_Dashboard" transform="translate(1420, 160)">
+    <text x="330" y="-14" text-anchor="middle" class="screen-title">03 • Home / Dashboard</text>
+    <rect x="0" y="0" width="660" height="450" class="flow-frame" />
+
+    <!-- Navbar mini -->
+    <rect x="0" y="0" width="660" height="30" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+    <rect x="12" y="5" width="36" height="20" rx="3" fill="#003057" />
+    <text x="30" y="18" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" fill="#ffffff" font-size="7">INATEL</text>
+    <rect x="150" y="5" width="90" height="20" rx="4" fill="#f1f5f9" stroke="#003057" />
+    <text x="195" y="18" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" fill="#003057">Painel</text>
+    <text x="270" y="18" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Vagas</text>
+    <text x="320" y="18" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Notícias</text>
+    <text x="380" y="18" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Minha Conta</text>
+
+    <!-- Top Card -->
+    <g transform="translate(20, 42)">
+      <rect x="0" y="0" width="620" height="70" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="15" y="18" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#0f172a">Olá, Nome do Usuário!</text>
+      <text x="15" y="32" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">Curso de Graduação • 1º Período • Matrícula: 0000</text>
+      <!-- 4 KPIs -->
+      <g transform="translate(15, 40)">
+        <rect x="0" y="0" width="140" height="22" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="70" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" fill="#003057">CRS: 00.0%</text>
+        <rect x="150" y="0" width="140" height="22" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="220" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" fill="#0f172a">AC: 000/000h</text>
+        <rect x="300" y="0" width="140" height="22" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="370" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" fill="#0f172a">CP: 00/00h</text>
+        <rect x="450" y="0" width="140" height="22" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="520" y="15" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" fill="#0f172a">Trilha: 00/00h</text>
+      </g>
+    </g>
+
+    <!-- Header seção -->
+    <g transform="translate(20, 124)">
+      <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="700" font-size="11" fill="#0f172a">Minhas Disciplinas, Aulas &amp; Notas</text>
+      <rect x="480" y="0" width="140" height="20" rx="3" fill="#003057" />
+      <text x="550" y="13" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#ffffff">+ Nova Disciplina</text>
+    </g>
+
+    <!-- 2 Cards mini de disciplina -->
+    <g transform="translate(20, 155)">
+      <!-- Card 1 -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="300" height="120" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+        <rect x="10" y="8" width="130" height="16" rx="3" fill="#e0f2fe" stroke="#bae6fd" />
+        <text x="75" y="19" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#0369a1">DISC 1 • TURMA A • SEG</text>
+        <text x="10" y="42" font-family="'Inter', sans-serif" font-weight="700" font-size="9" fill="#0f172a">DISC 1 - Disciplina 1</text>
+        <text x="10" y="56" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Prof. Docente 1 • Sala 01</text>
+        <rect x="10" y="65" width="55" height="16" rx="3" fill="#ecfdf5" stroke="#a7f3d0" />
+        <text x="37" y="76" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#059669">NP1: 00</text>
+        <rect x="70" y="65" width="55" height="16" rx="3" fill="#ecfdf5" stroke="#a7f3d0" />
+        <text x="97" y="76" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#059669">Trab.: 00</text>
+        <rect x="10" y="90" width="280" height="20" rx="3" fill="#ffffff" stroke="#64748b" />
+        <text x="150" y="103" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#334155">Editar Turma &amp; Notas</text>
+      </g>
+      <!-- Card 2 -->
+      <g transform="translate(320, 0)">
+        <rect x="0" y="0" width="300" height="120" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+        <rect x="10" y="8" width="130" height="16" rx="3" fill="#e0f2fe" stroke="#bae6fd" />
+        <text x="75" y="19" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#0369a1">DISC 2 • TURMA B • TER</text>
+        <text x="10" y="42" font-family="'Inter', sans-serif" font-weight="700" font-size="9" fill="#0f172a">DISC 2 - Disciplina 2</text>
+        <text x="10" y="56" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Prof. Docente 2 • Sala 02</text>
+        <rect x="10" y="65" width="55" height="16" rx="3" fill="#ecfdf5" stroke="#a7f3d0" />
+        <text x="37" y="76" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#059669">NP1: 00</text>
+        <rect x="70" y="65" width="55" height="16" rx="3" fill="#ecfdf5" stroke="#a7f3d0" />
+        <text x="97" y="76" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#059669">Trab.: 00</text>
+        <rect x="10" y="90" width="280" height="20" rx="3" fill="#ffffff" stroke="#64748b" />
+        <text x="150" y="103" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#334155">Editar Turma &amp; Notas</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- TELA 04: MODAL DISCIPLINA -->
+  <g id="Node_04_ModalDisciplina" transform="translate(2220, 160)">
+    <text x="250" y="-14" text-anchor="middle" class="screen-title">04 • Modal / Turma &amp; Disciplina</text>
+    <rect x="0" y="0" width="500" height="450" class="flow-frame" />
+
+    <rect x="25" y="25" width="450" height="400" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+    <g transform="translate(45, 45)">
+      <text x="0" y="18" font-family="'Inter', sans-serif" font-weight="700" font-size="14" fill="#0f172a">Editar Turma &amp; Avaliações</text>
+      <text x="0" y="34" font-family="'Inter', sans-serif" font-size="9" fill="#64748b">DISC 1 - Disciplina 1 • Turma A</text>
+      <line x1="0" y1="46" x2="410" y2="46" stroke="#e2e8f0" stroke-width="1" />
+
+      <text x="0" y="65" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Nome da Disciplina</text>
+      <rect x="0" y="70" width="410" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+      <text x="10" y="85" font-family="'Inter', sans-serif" font-size="8" font-weight="700" fill="#0f172a">Nome da Disciplina</text>
+
+      <text x="0" y="110" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Código &amp; Turma</text>
+      <rect x="0" y="115" width="200" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+      <rect x="210" y="115" width="200" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+      <!-- 3 caixas de Provas com isolamento TOTAL de coordenadas -->
+      <text x="0" y="160" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Lançamento de Provas &amp; Trabalhos</text>
+      <g transform="translate(0, 168)">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="130" height="44" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+          <text x="10" y="15" font-family="'Inter', sans-serif" font-size="7" fill="#334155">NP1</text>
+          <text x="10" y="33" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#003057">00</text>
+        </g>
+
+        <g transform="translate(140, 0)">
+          <rect x="0" y="0" width="130" height="44" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+          <text x="10" y="15" font-family="'Inter', sans-serif" font-size="7" fill="#334155">Projeto</text>
+          <text x="10" y="33" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#0f172a">00</text>
+        </g>
+
+        <g transform="translate(280, 0)">
+          <rect x="0" y="0" width="130" height="44" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+          <text x="10" y="15" font-family="'Inter', sans-serif" font-size="7" fill="#334155">NP2 Prevista</text>
+          <text x="10" y="33" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#0f172a">DD/MM</text>
+        </g>
+      </g>
+
+      <rect x="0" y="240" width="410" height="30" rx="4" fill="#003057" stroke="#003057" />
+      <text x="205" y="259" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#ffffff">Salvar Alterações</text>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- LINHA 2 (Y = 940): VAGAS E NOTÍCIAS                               -->
+  <!-- ================================================================= -->
+
+  <!-- TELA 05: VAGAS LINKEDIN -->
+  <g id="Node_05_Vagas" transform="translate(100, 940)">
+    <text x="280" y="-14" text-anchor="middle" class="screen-title">05 • Vagas LinkedIn</text>
+    <rect x="0" y="0" width="560" height="450" class="flow-frame" />
+
+    <!-- Top Card -->
+    <g transform="translate(20, 20)">
+      <rect x="0" y="0" width="520" height="70" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="15" y="24" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#0f172a">Vagas no LinkedIn</text>
+      <text x="15" y="42" font-family="'Inter', sans-serif" font-size="8.5" fill="#64748b">Oportunidades de estágio e emprego alinhadas ao seu perfil.</text>
+      <rect x="380" y="15" width="125" height="24" rx="4" fill="#003057" />
+      <text x="442" y="30" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#ffffff">Meu Diagnóstico</text>
+    </g>
+
+    <!-- Barra de busca -->
+    <g transform="translate(20, 105)">
+      <rect x="0" y="0" width="520" height="85" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="15" y="18" font-family="'Inter', sans-serif" font-size="8" font-weight="700" fill="#0f172a">Busca em Tempo Real no LinkedIn</text>
+      <rect x="15" y="30" width="230" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" />
+      <text x="22" y="45" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Cargo / Especialidade</text>
+      <rect x="255" y="30" width="160" height="24" rx="4" fill="#ffffff" stroke="#94a3b8" />
+      <text x="262" y="45" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Localidade / País</text>
+      <rect x="425" y="30" width="80" height="24" rx="4" fill="#003057" />
+      <text x="465" y="45" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#ffffff">Buscar</text>
+    </g>
+
+    <!-- 2 Cards de Vaga -->
+    <g transform="translate(20, 205)">
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="250" height="150" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+        <rect x="10" y="12" width="24" height="24" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="22" y="27" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" font-size="8" fill="#003057">V1</text>
+        <text x="40" y="22" font-family="'Inter', sans-serif" font-weight="700" font-size="9" fill="#0f172a">Título da Vaga 1</text>
+        <text x="40" y="34" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Empresa Parceira 1</text>
+        <rect x="10" y="55" width="230" height="18" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="15" y="67" font-family="'Inter', sans-serif" font-size="7" fill="#334155">✓ Requisito 1 • ✓ Requisito 2</text>
+        <rect x="10" y="105" width="230" height="24" rx="4" fill="#003057" stroke="#003057" />
+        <text x="125" y="120" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#ffffff">Ver no LinkedIn ↗</text>
+      </g>
+
+      <g transform="translate(270, 0)">
+        <rect x="0" y="0" width="250" height="150" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+        <rect x="10" y="12" width="24" height="24" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="22" y="27" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" font-size="8" fill="#003057">V2</text>
+        <text x="40" y="22" font-family="'Inter', sans-serif" font-weight="700" font-size="9" fill="#0f172a">Título da Vaga 2</text>
+        <text x="40" y="34" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Empresa Parceira 2</text>
+        <rect x="10" y="55" width="230" height="18" rx="3" fill="#f1f5f9" stroke="#cbd5e1" />
+        <text x="15" y="67" font-family="'Inter', sans-serif" font-size="7" fill="#334155">✓ Requisito 1 • ✓ Requisito 2</text>
+        <rect x="10" y="105" width="230" height="24" rx="4" fill="#003057" stroke="#003057" />
+        <text x="125" y="120" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#ffffff">Ver no LinkedIn ↗</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- TELA 06: NOTÍCIAS -->
+  <g id="Node_06_Noticias" transform="translate(800, 940)">
+    <text x="280" y="-14" text-anchor="middle" class="screen-title">06 • Notícias do Inatel</text>
+    <rect x="0" y="0" width="560" height="450" class="flow-frame" />
+
+    <g transform="translate(20, 20)">
+      <rect x="0" y="0" width="520" height="50" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="15" y="22" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#0f172a">Notícias do Inatel</text>
+      <text x="15" y="38" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">Portal Oficial de Comunicação Institucional</text>
+      <rect x="400" y="12" width="105" height="24" rx="4" fill="#003057" />
+      <text x="452" y="27" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#ffffff">Atualizar</text>
+    </g>
+
+    <g transform="translate(20, 85)">
+      <rect x="0" y="0" width="520" height="190" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <!-- Foto destaque -->
+      <rect x="0" y="0" width="190" height="190" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
+      <line x1="0" y1="0" x2="190" y2="190" stroke="#cbd5e1" stroke-dasharray="3,3" />
+      <line x1="190" y1="0" x2="0" y2="190" stroke="#cbd5e1" stroke-dasharray="3,3" />
+      <text x="95" y="100" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8.5" font-weight="700" fill="#475569">Foto Notícia</text>
+      <!-- Texto -->
+      <g transform="translate(205, 20)">
+        <rect x="0" y="0" width="60" height="16" rx="8" fill="#e0f2fe" stroke="#bae6fd" />
+        <text x="30" y="11" text-anchor="middle" font-size="7" font-weight="600" fill="#0369a1">Categoria</text>
+        <text x="0" y="36" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#0f172a">Título da Notícia Principal</text>
+        <text x="0" y="48" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#0f172a">em Destaque no Portal</text>
+        <text x="0" y="68" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">Texto descritivo introdutório da matéria...</text>
+        
+        <rect x="0" y="115" width="65" height="24" rx="4" fill="#ffffff" stroke="#64748b" />
+        <text x="32" y="130" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#334155">Resumo</text>
+        
+        <rect x="75" y="115" width="100" height="24" rx="4" fill="#003057" stroke="#003057" />
+        <text x="125" y="130" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#ffffff">Ir para notícia ↗</text>
+      </g>
+    </g>
+
+    <!-- 2 cards secundários -->
+    <g transform="translate(20, 290)">
+      <rect x="0" y="0" width="250" height="90" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="10" y="24" font-family="'Inter', sans-serif" font-weight="700" font-size="8.5" fill="#0f172a">Notícia Secundária 1</text>
+      <text x="10" y="40" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Resumo do fato...</text>
+      <rect x="10" y="55" width="55" height="20" rx="3" fill="#ffffff" stroke="#64748b" />
+      <text x="37" y="68" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" fill="#334155">Resumo</text>
+
+      <g transform="translate(270, 0)">
+        <rect x="0" y="0" width="250" height="90" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+        <text x="10" y="24" font-family="'Inter', sans-serif" font-weight="700" font-size="8.5" fill="#0f172a">Notícia Secundária 2</text>
+        <text x="10" y="40" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Resumo do fato...</text>
+        <rect x="10" y="55" width="55" height="20" rx="3" fill="#ffffff" stroke="#64748b" />
+        <text x="37" y="68" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" fill="#334155">Resumo</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- TELA 07: MODAL RESUMO DA NOTÍCIA -->
+  <g id="Node_07_ModalResumo" transform="translate(1500, 940)">
+    <text x="250" y="-14" text-anchor="middle" class="screen-title">07 • Modal Resumo da Notícia</text>
+    <rect x="0" y="0" width="500" height="450" class="flow-frame" />
+
+    <rect x="25" y="25" width="450" height="400" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+    <g transform="translate(45, 45)">
+      <circle cx="6" cy="10" r="4" fill="#003057" />
+      <text x="16" y="14" font-family="'Inter', sans-serif" font-weight="700" font-size="11" fill="#0f172a">Resumo da Notícia • Portal Inatel</text>
+      <line x1="0" y1="24" x2="410" y2="24" stroke="#e2e8f0" stroke-width="1" />
+
+      <rect x="0" y="35" width="410" height="75" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
+      <text x="205" y="75" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">Banner Ilustrativo da Matéria</text>
+
+      <text x="0" y="130" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#0f172a">Título da Notícia em Destaque</text>
+      <line x1="0" y1="140" x2="0" y2="175" stroke="#003057" stroke-width="2" />
+      <text x="10" y="152" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Texto introdutório com síntese da reportagem oficial...</text>
+
+      <rect x="0" y="190" width="410" height="85" rx="5" fill="#f8fafc" stroke="#cbd5e1" />
+      <text x="10" y="206" font-family="'Inter', sans-serif" font-weight="700" font-size="7.5" fill="#003057">✓ RESUMO DA NOTÍCIA (PONTOS PRINCIPAIS)</text>
+      <text x="10" y="224" font-family="'Inter', sans-serif" font-size="7" fill="#334155">• Tópico 1 com dados principais da notícia</text>
+      <text x="10" y="240" font-family="'Inter', sans-serif" font-size="7" fill="#334155">• Tópico 2 com desdobramentos acadêmicos</text>
+      <text x="10" y="256" font-family="'Inter', sans-serif" font-size="7" fill="#334155">• Tópico 3 com conclusões e resultados</text>
+
+      <rect x="230" y="295" width="180" height="26" rx="4" fill="#003057" stroke="#003057" />
+      <text x="320" y="312" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#ffffff">Abrir notícia original ↗</text>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- LINHA 3 (Y = 1700): MINHA CONTA E SUB-ABAS                         -->
+  <!-- ================================================================= -->
+
+  <!-- TELA 08: PERFIL (HORAS & CRS) -->
+  <g id="Node_08_Perfil" transform="translate(100, 1700)">
+    <text x="280" y="-14" text-anchor="middle" class="screen-title">08 • Minha Conta / Horas &amp; CRS</text>
+    <rect x="0" y="0" width="560" height="460" class="flow-frame" />
+
+    <!-- Carteirinha e KPIs mini -->
+    <g transform="translate(20, 20)">
+      <rect x="0" y="0" width="520" height="95" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <rect x="15" y="12" width="50" height="18" rx="3" fill="#003057" />
+      <text x="40" y="24" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="800" font-size="8" fill="#ffffff">INATEL</text>
+      <text x="15" y="48" font-family="'Inter', sans-serif" font-weight="700" font-size="11" fill="#003057">Nome do Usuário</text>
+      <text x="15" y="62" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">Matrícula: 0000 • Regular • Ativo</text>
+      <text x="15" y="76" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">usuario@inatel.br • (00) 00000-0000</text>
+    </g>
+
+    <!-- Sub-abas -->
+    <g transform="translate(20, 130)">
+      <rect x="0" y="0" width="135" height="24" rx="5" fill="#003057" />
+      <text x="67" y="16" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="700" fill="#ffffff">Horas AC, CP &amp; Trilha</text>
+      <rect x="140" y="0" width="120" height="24" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
+      <text x="200" y="16" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Análise LinkedIn</text>
+      <rect x="265" y="0" width="120" height="24" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
+      <text x="325" y="16" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Dados Cadastrais</text>
+      <rect x="390" y="0" width="120" height="24" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
+      <text x="450" y="16" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Segurança &amp; Senha</text>
+    </g>
+
+    <!-- Card de Horas com ISOLAMENTO TOTAL DE COORDENADAS -->
+    <g transform="translate(20, 170)">
+      <rect x="0" y="0" width="520" height="235" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+      <text x="15" y="24" font-family="'Inter', sans-serif" font-weight="700" font-size="11" fill="#0f172a">Controle de Horas Validadas &amp; CRS</text>
+      <g transform="translate(15, 45)">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="235" height="46" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+          <text x="10" y="16" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">AC: Validadas / Meta</text>
+          <text x="10" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#003057">000h / 000h (00%)</text>
+        </g>
+        <g transform="translate(255, 0)">
+          <rect x="0" y="0" width="235" height="46" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+          <text x="10" y="16" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">CP: Validadas / Meta</text>
+          <text x="10" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#003057">00h / 00h (00%)</text>
+        </g>
+      </g>
+      <g transform="translate(15, 105)">
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="235" height="46" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+          <text x="10" y="16" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">TRILHA: Validadas / Meta</text>
+          <text x="10" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#003057">00h / 00h (00%)</text>
+        </g>
+        <g transform="translate(255, 0)">
+          <rect x="0" y="0" width="235" height="46" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+          <text x="10" y="16" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">CRS Semestral</text>
+          <text x="10" y="34" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#003057">00,0%</text>
+        </g>
+      </g>
+      <rect x="310" y="175" width="195" height="32" rx="4" fill="#003057" stroke="#003057" />
+      <text x="407" y="195" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8.5" font-weight="600" fill="#ffffff">Salvar Horas &amp; CRS</text>
+    </g>
+  </g>
+
+  <!-- TELA 09: ANÁLISE LINKEDIN -->
+  <g id="Node_09_AnalisadorLinkedIn" transform="translate(800, 1700)">
+    <text x="280" y="-14" text-anchor="middle" class="screen-title">09 • Minha Conta / Análise LinkedIn</text>
+    <rect x="0" y="0" width="560" height="460" class="flow-frame" />
+
+    <g transform="translate(20, 20)">
+      <rect x="0" y="0" width="520" height="40" rx="5" fill="#ffffff" stroke="#94a3b8" />
+      <text x="12" y="24" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">https://www.linkedin.com/in/perfil-usuario</text>
+      <rect x="400" y="6" width="110" height="28" rx="4" fill="#003057" />
+      <text x="455" y="23" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#ffffff">Reanalisar</text>
+    </g>
+
+    <g transform="translate(20, 75)">
+      <!-- Preview perfil -->
+      <rect x="0" y="0" width="320" height="320" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <circle cx="40" cy="40" r="22" fill="#e2e8f0" stroke="#94a3b8" />
+      <text x="40" y="44" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="700" font-size="9">US</text>
+      <text x="75" y="32" font-family="'Inter', sans-serif" font-weight="700" font-size="10" fill="#0f172a">Nome do Usuário</text>
+      <text x="75" y="46" font-family="'Inter', sans-serif" font-size="7.5" fill="#64748b">Cargo • Instituição</text>
+      
+      <rect x="15" y="75" width="290" height="70" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+      <text x="25" y="92" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#334155">RESUMO PROFISSIONAL</text>
+      <text x="25" y="108" font-family="'Inter', sans-serif" font-size="7" fill="#64748b">Texto descritivo do perfil do estudante...</text>
+
+      <rect x="15" y="160" width="290" height="40" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+      <text x="25" y="175" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#334155">COMPETÊNCIAS (6)</text>
+      <text x="25" y="190" font-family="'Inter', sans-serif" font-size="6.5" fill="#003057">Comp 1 • Comp 2 • Comp 3 • Comp 4</text>
+
+      <!-- Score Card -->
+      <g transform="translate(335, 0)">
+        <rect x="0" y="0" width="185" height="320" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+        <text x="15" y="24" font-family="'Inter', sans-serif" font-size="8" font-weight="700" fill="#64748b">FORÇA DO PERFIL</text>
+        <text x="15" y="60" font-family="'Inter', sans-serif" font-weight="700" font-size="28" fill="#059669">00</text>
+        <text x="60" y="55" font-family="'Inter', sans-serif" font-size="10" fill="#64748b">/100 pts</text>
+        <rect x="15" y="70" width="155" height="6" rx="3" fill="#cbd5e1" />
+        <rect x="15" y="70" width="125" height="6" rx="3" fill="#059669" />
+
+        <text x="15" y="105" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Identidade &amp; Rede: 00/20</text>
+        <text x="15" y="135" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Headline &amp; Sobre: 00/15</text>
+        <text x="15" y="165" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Experiências: 00/20</text>
+        <text x="15" y="195" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Projetos: 00/15</text>
+        <text x="15" y="225" font-family="'Inter', sans-serif" font-size="7.5" fill="#334155">Certificados: 00/15</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- TELA 10: DADOS CADASTRAIS -->
+  <g id="Node_10_DadosCadastrais" transform="translate(1500, 1700)">
+    <text x="250" y="-14" text-anchor="middle" class="screen-title">10 • Minha Conta / Dados Cadastrais</text>
+    <rect x="0" y="0" width="500" height="460" class="flow-frame" />
+
+    <g transform="translate(25, 25)">
+      <text x="0" y="18" font-family="'Inter', sans-serif" font-weight="700" font-size="13" fill="#0f172a">Alterar Dados da Conta</text>
+      <text x="0" y="34" font-family="'Inter', sans-serif" font-size="8.5" fill="#64748b">Atualize dados cadastrais e acadêmicos.</text>
+
+      <text x="0" y="60" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Nome Completo</text>
+      <rect x="0" y="66" width="450" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+      <text x="8" y="81" font-family="'Inter', sans-serif" font-size="8" fill="#0f172a">Nome Completo do Usuário</text>
+
+      <text x="0" y="105" font-family="'Inter', sans-serif" font-size="8" fill="#334155">E-mail Institucional</text>
+      <rect x="0" y="111" width="450" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+      <text x="8" y="126" font-family="'Inter', sans-serif" font-size="8" fill="#0f172a">usuario@inatel.br</text>
+
+      <text x="0" y="150" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Curso &amp; Matrícula</text>
+      <rect x="0" y="156" width="220" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+      <rect x="230" y="156" width="220" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+      <text x="0" y="195" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Telefone &amp; CRS</text>
+      <rect x="0" y="201" width="220" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+      <rect x="230" y="201" width="220" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+      <text x="0" y="240" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Links Sociais (GitHub / LinkedIn)</text>
+      <rect x="0" y="246" width="450" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+      <rect x="0" y="300" width="450" height="34" rx="5" fill="#003057" stroke="#003057" />
+      <text x="225" y="322" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#ffffff">✓ Salvar Dados da Conta</text>
+    </g>
+  </g>
+
+  <!-- TELA 11: SEGURANÇA & SENHA -->
+  <g id="Node_11_SegurancaSenha" transform="translate(2140, 1700)">
+    <text x="250" y="-14" text-anchor="middle" class="screen-title">11 • Minha Conta / Segurança &amp; Senha</text>
+    <rect x="0" y="0" width="500" height="460" class="flow-frame" />
+
+    <g transform="translate(25, 25)">
+      <!-- Card Senha -->
+      <rect x="0" y="0" width="450" height="200" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+      <g transform="translate(20, 20)">
+        <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#0f172a">Alterar Senha de Acesso</text>
+        <text x="0" y="38" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Senha Atual *</text>
+        <rect x="0" y="44" width="410" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+        <text x="8" y="59" font-family="'Inter', sans-serif" font-size="8" fill="#94a3b8">••••••••</text>
+
+        <text x="0" y="85" font-family="'Inter', sans-serif" font-size="8" fill="#334155">Nova Senha &amp; Confirmação *</text>
+        <rect x="0" y="91" width="200" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+        <rect x="210" y="91" width="200" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" />
+
+        <rect x="0" y="130" width="180" height="28" rx="4" fill="#003057" stroke="#003057" />
+        <text x="90" y="148" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" font-weight="600" fill="#ffffff">Atualizar Senha</text>
+      </g>
+
+      <!-- Card Sessão -->
+      <g transform="translate(0, 220)">
+        <rect x="0" y="0" width="450" height="150" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+        <g transform="translate(20, 20)">
+          <text x="0" y="14" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#0f172a">Sessão &amp; Privacidade</text>
+          <text x="0" y="38" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">Usuário: usuario@inatel.br</text>
+          <text x="0" y="54" font-family="'Inter', sans-serif" font-size="8" fill="#64748b">Status: Matrícula 0000 • Ativa</text>
+          
+          <rect x="0" y="75" width="410" height="30" rx="4" fill="#fee2e2" stroke="#dc2626" />
+          <text x="205" y="94" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" font-weight="700" fill="#dc2626">Encerrar Sessão</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- SETAS E CONEXÕES DE FLUXO (100% ORTOGONAIS PELOS CORREDORES)       -->
+  <!-- SEM NENHUMA INTERSEÇÃO COM TELAS, TÍTULOS OU BOTÕES               -->
+  <!-- ================================================================= -->
+
+  <!-- Seta 1: Login -> Cadastro (Horizontal no vão x=620 a 760) -->
+  <path d="M 620,280 L 760,280" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(645, 262)">
+    <rect x="0" y="0" width="90" height="18" class="flow-label-bg" />
+    <text x="45" y="12" text-anchor="middle" class="flow-label-text">Aba Cadastro</text>
+  </g>
+
+  <!-- Seta 2: Cadastro -> Login (Horizontal no vão x=760 a 620) -->
+  <path d="M 760,340 L 620,340" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(655, 322)">
+    <rect x="0" y="0" width="70" height="18" class="flow-label-bg" />
+    <text x="35" y="12" text-anchor="middle" class="flow-label-text">Aba Entrar</text>
+  </g>
+
+  <!-- Seta 3: Login -> Dashboard (Pelo Corredor 1: y=710, abaixo de todas as telas) -->
+  <path d="M 450,610 L 450,710 L 1550,710 L 1550,610" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(945, 700)">
+    <rect x="0" y="0" width="115" height="20" class="flow-label-bg" />
+    <text x="57.5" y="14" text-anchor="middle" class="flow-label-text">Entrar (Autenticado)</text>
+  </g>
+
+  <!-- Seta 4: Cadastro -> Dashboard (Horizontal no vão x=1280 a 1420) -->
+  <path d="M 1280,380 L 1420,380" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(1310, 362)">
+    <rect x="0" y="0" width="80" height="18" class="flow-label-bg" />
+    <text x="40" y="12" text-anchor="middle" class="flow-label-text">Cadastrado</text>
+  </g>
+
+  <!-- Seta 5: Dashboard <-> Modal Disciplina (Horizontal no vão x=2080 a 2220) -->
+  <path d="M 2080,380 L 2220,380" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(2105, 362)">
+    <rect x="0" y="0" width="90" height="18" class="flow-label-bg" />
+    <text x="45" y="12" text-anchor="middle" class="flow-label-text">Editar Turma</text>
+  </g>
+
+  <!-- Seta 6: Dashboard -> Vagas (Corredor 1 y=770 -> vão vertical x=730 -> entra pela direita de 05) -->
+  <path d="M 1650,610 L 1650,770 L 730,770 L 730,1050 L 660,1050" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(1140, 760)">
+    <rect x="0" y="0" width="85" height="20" class="flow-label-bg" />
+    <text x="42.5" y="14" text-anchor="middle" class="flow-label-text">Menu: Vagas</text>
+  </g>
+
+  <!-- Seta 7: Dashboard -> Notícias (Corredor 1 y=830 -> vão vertical x=1430 -> entra pela direita de 06) -->
+  <path d="M 1750,610 L 1750,830 L 1430,830 L 1430,1050 L 1360,1050" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(1540, 820)">
+    <rect x="0" y="0" width="95" height="20" class="flow-label-bg" />
+    <text x="47.5" y="14" text-anchor="middle" class="flow-label-text">Menu: Notícias</text>
+  </g>
+
+  <!-- Seta 8: Notícias <-> Modal Resumo (Horizontal no vão x=1360 a 1500) -->
+  <path d="M 1360,1140 L 1500,1140" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(1385, 1122)">
+    <rect x="0" y="0" width="90" height="18" class="flow-label-bg" />
+    <text x="45" y="12" text-anchor="middle" class="flow-label-text">Ver Resumo</text>
+  </g>
+
+  <!-- Seta 9: Dashboard -> Minha Conta (Expressway Leste x=2080 -> Corredor 2 y=1540 -> entra pela esquerda de 08) -->
+  <path d="M 1850,610 L 1850,890 L 2080,890 L 2080,1540 L 50,1540 L 50,1850 L 100,1850" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(1015, 1530)">
+    <rect x="0" y="0" width="115" height="20" class="flow-label-bg" />
+    <text x="57.5" y="14" text-anchor="middle" class="flow-label-text">Menu: Minha Conta</text>
+  </g>
+
+  <!-- Seta 10: Minha Conta -> Sub-aba LinkedIn (Horizontal no vão x=660 a 800) -->
+  <path d="M 660,1850 L 800,1850" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(685, 1832)">
+    <rect x="0" y="0" width="90" height="18" class="flow-label-bg" />
+    <text x="45" y="12" text-anchor="middle" class="flow-label-text">Aba LinkedIn</text>
+  </g>
+
+  <!-- Seta 11: Minha Conta -> Sub-aba Dados Cadastrais (Horizontal no vão x=1360 a 1500) -->
+  <path d="M 1360,1850 L 1500,1850" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(1375, 1832)">
+    <rect x="0" y="0" width="110" height="18" class="flow-label-bg" />
+    <text x="55" y="12" text-anchor="middle" class="flow-label-text">Aba Dados Cadastrais</text>
+  </g>
+
+  <!-- Seta 12: Minha Conta -> Sub-aba Segurança & Senha (Horizontal no vão x=2000 a 2140) -->
+  <path d="M 2000,1850 L 2140,1850" class="flow-arrow" marker-end="url(#arrow-blue)" />
+  <g transform="translate(2025, 1832)">
+    <rect x="0" y="0" width="90" height="18" class="flow-label-bg" />
+    <text x="45" y="12" text-anchor="middle" class="flow-label-text">Aba Segurança</text>
+  </g>
+</svg>
