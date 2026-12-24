@@ -2,6 +2,7 @@ import os
 import re
 from pathlib import Path
 from typing import AsyncGenerator
+from urllib.parse import quote_plus
 from dotenv import load_dotenv
 from sqlalchemy import inspect, text
 from sqlalchemy.ext.asyncio import (
@@ -13,12 +14,48 @@ from sqlalchemy.ext.asyncio import (
 )
 from sqlalchemy.orm import DeclarativeBase
 
-# Carrega o .env da raiz do repositório (S05/.env)
+# Carrega o .env da raiz do repositório (S05/.env) se existir (desenvolvimento local)
 ROOT_ENV_PATH = Path(__file__).resolve().parent.parent / ".env"
 load_dotenv(dotenv_path=ROOT_ENV_PATH)
 
-DEFAULT_PG_URL = "postgresql+asyncpg://postgres:postgres@localhost:5432/inatel"
-DATABASE_URL = os.getenv("DATABASE_URL", DEFAULT_PG_URL).strip() or DEFAULT_PG_URL
+APP_ENV = os.getenv("APP_ENV", "development").strip().lower()
+IS_PRODUCTION = APP_ENV == "production"
+ALLOW_SQLITE_FALLBACK = os.getenv(
+    "ALLOW_SQLITE_FALLBACK",
+    "false" if IS_PRODUCTION else "true",
+).strip().lower() in ("1", "true", "yes", "on")
+
+
+def _build_database_url() -> str:
+    explicit_url = os.getenv("DATABASE_URL", "").strip()
+    if explicit_url:
+        return explicit_url
+
+    pg_user = os.getenv("POSTGRES_USER", "").strip()
+    pg_password = os.getenv("POSTGRES_PASSWORD", "")
+    pg_db = os.getenv("POSTGRES_DB", "").strip()
+    pg_host = os.getenv("POSTGRES_HOST", "postgres" if IS_PRODUCTION else "localhost").strip()
+    pg_port = os.getenv("POSTGRES_PORT", "5432").strip()
+
+    if pg_user and pg_db:
+        if IS_PRODUCTION and not pg_password:
+            raise RuntimeError(
+                "POSTGRES_PASSWORD não configurada. Defina DATABASE_URL ou POSTGRES_PASSWORD em produção."
+            )
+        user_enc = quote_plus(pg_user)
+        pass_enc = quote_plus(pg_password)
+        return f"postgresql+asyncpg://{user_enc}:{pass_enc}@{pg_host}:{pg_port}/{pg_db}"
+
+    if IS_PRODUCTION:
+        raise RuntimeError(
+            "Configuração do PostgreSQL ausente. Defina DATABASE_URL ou POSTGRES_USER, "
+            "POSTGRES_PASSWORD, POSTGRES_DB, POSTGRES_HOST e POSTGRES_PORT."
+        )
+
+    return "postgresql+asyncpg://postgres:postgres@localhost:5432/inatel"
+
+
+DATABASE_URL = _build_database_url()
 FALLBACK_SQLITE_PATH = Path(__file__).resolve().parent / "inatel_local.db"
 FALLBACK_SQLITE_URL = f"sqlite+aiosqlite:///{FALLBACK_SQLITE_PATH.as_posix()}"
 
@@ -35,15 +72,21 @@ active_db_mode: str = "uninitialized"
 async def _ensure_schema_migrations(conn: AsyncConnection) -> None:
     """Garante que bancos já criados anteriormente recebam novas colunas acadêmicas, autenticação e notícias."""
 
-    def get_existing_columns(sync_conn) -> dict[str, set[str]]:
+    def get_existing_schema(sync_conn) -> tuple[dict[str, set[str]], str]:
         insp = inspect(sync_conn)
         result: dict[str, set[str]] = {}
+        matricula_type = ""
         for tbl in ("usuarios", "aulas", "noticias"):
             if insp.has_table(tbl):
-                result[tbl] = {c["name"] for c in insp.get_columns(tbl)}
-        return result
+                cols = insp.get_columns(tbl)
+                result[tbl] = {c["name"] for c in cols}
+                if tbl == "usuarios":
+                    for c in cols:
+                        if c["name"] == "matricula":
+                            matricula_type = str(c.get("type", "")).lower()
+        return result, matricula_type
 
-    existing = await conn.run_sync(get_existing_columns)
+    existing, matricula_type = await conn.run_sync(get_existing_schema)
 
     if "usuarios" in existing:
         u_cols = existing["usuarios"]
@@ -110,7 +153,7 @@ async def _ensure_schema_migrations(conn: AsyncConnection) -> None:
                 {"mat": novo_num, "uid": uid},
             )
 
-        if conn.dialect.name == "postgresql":
+        if conn.dialect.name == "postgresql" and "int" not in matricula_type:
             await conn.execute(
                 text("ALTER TABLE usuarios ALTER COLUMN matricula TYPE INTEGER USING matricula::integer")
             )
@@ -141,10 +184,9 @@ async def _ensure_schema_migrations(conn: AsyncConnection) -> None:
 
 async def init_database() -> str:
     """
-    Tenta conectar e criar as tabelas no PostgreSQL configurado no .env da raiz.
-    Caso o serviço PostgreSQL não esteja rodando localmente no momento do teste,
-    ativa automaticamente o fallback local assíncrono (SQLite) com o mesmo schema ORM,
-    garantindo que `npm start` funcione de primeira sem travar a API.
+    Conecta e cria/atualiza as tabelas no PostgreSQL configurado via variáveis de ambiente.
+    Em produção (APP_ENV=production ou ALLOW_SQLITE_FALLBACK=false), jamais usa SQLite como
+    fallback silencioso: se o PostgreSQL não estiver disponível, a inicialização falha claramente.
     """
     global engine, SessionLocal, active_db_mode
 
@@ -152,7 +194,12 @@ async def init_database() -> str:
 
     connect_args = {}
     if DATABASE_URL.startswith("postgresql+asyncpg"):
-        connect_args = {"timeout": 2.5}
+        connect_args = {"timeout": 10.0 if IS_PRODUCTION else 2.5}
+    elif IS_PRODUCTION or not ALLOW_SQLITE_FALLBACK:
+        raise RuntimeError(
+            "DATABASE_URL inválida para produção. Utilize PostgreSQL com driver assíncrono "
+            "(postgresql+asyncpg://...)."
+        )
 
     try:
         pg_engine = create_async_engine(
@@ -162,6 +209,9 @@ async def init_database() -> str:
             connect_args=connect_args,
         )
         async with pg_engine.begin() as conn:
+            if conn.dialect.name == "postgresql":
+                # Evita condição de corrida em inicializações simultâneas de DDL/migrações
+                await conn.execute(text("SELECT pg_advisory_xact_lock(5052026)"))
             await conn.run_sync(Base.metadata.create_all)
             await _ensure_schema_migrations(conn)
 
@@ -172,8 +222,18 @@ async def init_database() -> str:
             expire_on_commit=False,
         )
         active_db_mode = "postgresql"
-        print("[DB] Conectado com sucesso ao PostgreSQL configurado no .env!")
+        print("[DB] Conectado com sucesso ao PostgreSQL!")
     except Exception as exc:
+        if not ALLOW_SQLITE_FALLBACK:
+            print(
+                f"[DB] ERRO FATAL: Falha ao conectar ao PostgreSQL em "
+                f"{_get_safe_db_target()} ({exc.__class__.__name__}: {exc}). "
+                "Fallback para SQLite está desabilitado."
+            )
+            raise RuntimeError(
+                f"PostgreSQL indisponível em {_get_safe_db_target()}: {exc}"
+            ) from exc
+
         print(
             f"[DB] Aviso: PostgreSQL indisponível ({exc.__class__.__name__}). "
             f"Usando banco local de fallback ({FALLBACK_SQLITE_PATH.name}) para testes locais."
@@ -197,6 +257,21 @@ async def init_database() -> str:
     return active_db_mode
 
 
+def _get_safe_db_target() -> str:
+    return DATABASE_URL.split("@")[-1] if "@" in DATABASE_URL else DATABASE_URL
+
+
+async def check_database_connection() -> bool:
+    if engine is None:
+        return False
+    try:
+        async with engine.connect() as conn:
+            await conn.execute(text("SELECT 1"))
+        return True
+    except Exception:
+        return False
+
+
 async def close_database() -> None:
     global engine
     if engine is not None:
@@ -206,7 +281,7 @@ async def close_database() -> None:
 def get_db_status() -> dict:
     return {
         "mode": active_db_mode,
-        "configured_postgres": DATABASE_URL.split("@")[-1] if "@" in DATABASE_URL else DATABASE_URL,
+        "configured_postgres": _get_safe_db_target(),
     }
 
 

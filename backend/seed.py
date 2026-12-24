@@ -1,5 +1,5 @@
 import json
-from sqlalchemy import delete, func, or_, select
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from auth import hash_password
 from models import Aula, Evento, Noticia, Usuario
@@ -218,7 +218,7 @@ async def seed_initial_data(session: AsyncSession) -> None:
                 aula.usuario_id = existing_user.id
             padrao = AVALIACOES_PADRAO_POR_CODIGO.get((aula.codigo or "").upper())
             if padrao:
-                if not aula.turma or aula.turma == "A":
+                if not aula.turma:
                     aula.turma = padrao[0]
                 if not aula.avaliacoes_json or aula.avaliacoes_json.strip() in ("", "[]"):
                     avaliacoes_json = json.dumps(padrao[1], ensure_ascii=False)
@@ -280,17 +280,7 @@ async def seed_initial_data(session: AsyncSession) -> None:
             ]
         )
 
-    # 4. Notícias Reais exclusivas do Portal Inatel (remove eventuais matérias de outras fontes)
-    await session.execute(
-        delete(Noticia).where(
-            or_(
-                Noticia.url_original.is_(None),
-                Noticia.url_original == "",
-                ~func.lower(Noticia.url_original).like("%inatel.br%"),
-            )
-        )
-    )
-
+    # 4. Notícias Reais exclusivas do Portal Inatel (seed não destrutivo)
     res_reais = await session.execute(
         select(func.count(Noticia.id)).where(
             func.lower(Noticia.url_original).like("%inatel.br%")

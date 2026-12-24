@@ -158,7 +158,7 @@ export default function App() {
       setDbStatus(null);
       setErroApi(
         err.message ||
-          'Não foi possível conectar ao backend FastAPI em http://localhost:8000.'
+          'Não foi possível conectar ao servidor da API. Tente novamente em instantes.'
       );
     } finally {
       setCarregandoDados(false);

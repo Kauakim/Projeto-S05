@@ -10,10 +10,22 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from database import get_db
+from database import IS_PRODUCTION, get_db
 from models import Usuario
 
-SECRET_KEY = os.getenv("SECRET_KEY", "inatel-portal-s05-jwt-secret-key-2026")
+_env_secret_key = os.getenv("SECRET_KEY", "").strip()
+if _env_secret_key:
+    SECRET_KEY = _env_secret_key
+elif IS_PRODUCTION:
+    raise RuntimeError(
+        "SECRET_KEY não configurada. Defina a variável de ambiente SECRET_KEY em produção."
+    )
+else:
+    SECRET_KEY = secrets.token_urlsafe(32)
+    print(
+        "[AUTH] Aviso: SECRET_KEY não definida no ambiente; usando chave temporária "
+        "apenas para desenvolvimento local."
+    )
 TOKEN_EXPIRE_SECONDS = 60 * 60 * 24 * 7  # 7 dias
 PBKDF2_ITERATIONS = 260_000
 

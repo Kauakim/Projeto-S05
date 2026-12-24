@@ -1,12 +1,13 @@
 import { handleMockFallback } from './mockData';
 
-const API_BASE = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/$/, '');
+const rawApiUrl = (import.meta.env.VITE_API_URL || '').trim();
+const API_BASE = rawApiUrl && rawApiUrl !== '/' ? rawApiUrl.replace(/\/$/, '') : '';
 const TOKEN_KEY = 'inatel_auth_token';
 
 // Se estiver rodando no GitHub Pages (ou qualquer ambiente estático) sem VITE_API_URL configurada,
 // usa direto o mockData para evitar erros vermelhos de ERR_CONNECTION_REFUSED no console do navegador.
 const isGitHubPagesNoBackend =
-  !import.meta.env.VITE_API_URL &&
+  !rawApiUrl &&
   typeof window !== 'undefined' &&
   (window.location.hostname.endsWith('github.io') || window.location.hostname.includes('github.io'));
 

@@ -1,8 +1,10 @@
 import json
+import os
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from fastapi import Depends, FastAPI, HTTPException, Query, status
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from sqlalchemy import delete, desc, func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -15,7 +17,7 @@ from auth import (
     verify_password,
 )
 from curriculo_inatel import obter_metas_por_curso
-from database import close_database, get_db, get_db_status, init_database
+from database import check_database_connection, close_database, get_db, get_db_status, init_database
 from linkedin_service import coletar_e_analisar_perfil_linkedin, coletar_vagas_linkedin
 from news_service import chave_ordenacao_noticia, sincronizar_noticias_no_banco
 from models import (
@@ -65,13 +67,20 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+_default_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:3000",
+]
+_extra_origins = [
+    origin.strip().rstrip("/")
+    for origin in os.getenv("CORS_ORIGINS", "").split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:3000",
-    ],
+    allow_origins=list(dict.fromkeys(_default_origins + _extra_origins)),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -80,11 +89,15 @@ app.add_middleware(
 
 @app.get("/api/health")
 async def health_check():
-    return {
-        "status": "ok",
+    db_ok = await check_database_connection()
+    payload = {
+        "status": "ok" if db_ok else "error",
         "service": "inatel-portal-api",
         "database": get_db_status(),
     }
+    if not db_ok:
+        return JSONResponse(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, content=payload)
+    return payload
 
 
 # ==========================================
