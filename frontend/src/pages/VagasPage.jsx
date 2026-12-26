@@ -22,7 +22,7 @@ export default function VagasPage({
               Vagas no LinkedIn
             </h1>
             <p className="text-sm theme-text-secondary max-w-2xl">
-              Busque oportunidades reais de estágio, trainee e emprego diretamente no LinkedIn de
+              Busque oportunidades reais de emprego e estágio diretamente no LinkedIn de
               acordo com seu curso, áreas de interesse e competências detectadas no seu perfil.
             </p>
           </div>

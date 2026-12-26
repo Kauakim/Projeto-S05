@@ -250,9 +250,6 @@ export default function UserProfilePage({
               className="w-16 h-16 rounded-2xl border-2 border-white/40 shadow-md object-cover shrink-0"
             />
             <div className="min-w-0">
-              <span className="text-[11px] uppercase tracking-wider text-sky-200 font-bold">
-                Identidade Estudantil Digital
-              </span>
               <h1 className="text-xl sm:text-2xl font-extrabold truncate">
                 {usuario?.nome || 'Kauã'}
               </h1>
@@ -322,40 +319,28 @@ export default function UserProfilePage({
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <button
-              type="button"
-              onClick={() => setSecaoAtiva('horas')}
-              className="theme-muted border rounded-xl p-3 text-left hover:border-[#126ae2] transition cursor-pointer"
-            >
+            <div className="theme-muted border rounded-xl p-3 text-left">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-[11px] font-bold theme-text-secondary uppercase">CRS</span>
                 <Icon name="chartPie" className="w-4 h-4 theme-accent-text" />
               </div>
               <p className="text-xl font-extrabold">{usuario?.crs !== undefined ? `${Number(usuario.crs).toFixed(1)}%` : '86.4%'}</p>
               <span className="text-[11px] theme-text-secondary">Coeficiente semestral</span>
-            </button>
+            </div>
 
-            <button
-              type="button"
-              onClick={() => onNavigate('dashboard')}
-              className="theme-muted border rounded-xl p-3 text-left hover:border-[#126ae2] transition cursor-pointer"
-            >
+            <div className="theme-muted border rounded-xl p-3 text-left">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-[11px] font-bold theme-text-secondary uppercase">Média</span>
                 <Icon name="cap" className="w-4 h-4 theme-accent-text" />
               </div>
               <p className="text-xl font-extrabold">{mediaDisciplinasSemestre.toFixed(1)}</p>
               <span className="text-[11px] theme-text-secondary">{aulas.length} disciplinas</span>
-            </button>
+            </div>
 
-            <button
-              type="button"
-              onClick={() => setSecaoAtiva('horas')}
-              className="theme-muted border rounded-xl p-3 text-left hover:border-[#126ae2] transition cursor-pointer"
-            >
+            <div className="theme-muted border rounded-xl p-3 text-left">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-[11px] font-bold theme-text-secondary uppercase">Horas</span>
-                <Icon name="hourglass" className="w-4 h-4 text-emerald-600" />
+                <Icon name="hourglass" className="w-4 h-4 theme-accent-text" />
               </div>
               <p className="text-xl font-extrabold">
                 {progressoPilares.ac.atual +
@@ -364,13 +349,9 @@ export default function UserProfilePage({
                 h
               </p>
               <span className="text-[11px] theme-text-secondary">AC + CP + Trilha</span>
-            </button>
+            </div>
 
-            <button
-              type="button"
-              onClick={() => setSecaoAtiva('linkedin')}
-              className="theme-muted border rounded-xl p-3 text-left hover:border-[#126ae2] transition cursor-pointer"
-            >
+            <div className="theme-muted border rounded-xl p-3 text-left">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-[11px] font-bold theme-text-secondary uppercase">LinkedIn</span>
                 <Icon name="link" className="w-4 h-4 theme-accent-text" />
@@ -379,18 +360,14 @@ export default function UserProfilePage({
                 {analiseLinkedIn ? `${analiseLinkedIn.pontuacao_perfil}/100` : '—'}
               </p>
               <span className="text-[11px] theme-text-secondary">
-                {analiseLinkedIn ? 'Força do perfil' : 'Analisar perfil'}
+                {analiseLinkedIn ? 'Força do perfil' : 'Perfil não analisado'}
               </span>
-            </button>
+            </div>
           </div>
 
           {/* 3 Barras de Progresso: AC, CP e Trilha */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-[var(--border-subtle)]">
-            <button
-              type="button"
-              onClick={() => setSecaoAtiva('horas')}
-              className="theme-muted border rounded-xl p-3 text-left space-y-1.5 hover:border-[#126ae2] transition cursor-pointer"
-            >
+            <div className="theme-muted border rounded-xl p-3 text-left space-y-1.5">
               <div className="flex items-center justify-between text-xs">
                 <span className="font-extrabold theme-accent-text">AC</span>
                 <span className="font-bold">
@@ -406,37 +383,29 @@ export default function UserProfilePage({
               <span className="text-[10px] theme-text-secondary block">
                 Atividades Complementares
               </span>
-            </button>
+            </div>
 
-            <button
-              type="button"
-              onClick={() => setSecaoAtiva('horas')}
-              className="theme-muted border rounded-xl p-3 text-left space-y-1.5 hover:border-emerald-500 transition cursor-pointer"
-            >
+            <div className="theme-muted border rounded-xl p-3 text-left space-y-1.5">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-extrabold text-emerald-600 dark:text-emerald-400">CP</span>
+                <span className="font-extrabold theme-accent-text">CP</span>
                 <span className="font-bold">
                   {progressoPilares.cp.atual}/{progressoPilares.cp.meta}h ({progressoPilares.cp.pct}%)
                 </span>
               </div>
               <div className="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                 <div
-                  className="h-full rounded-full bg-emerald-500 transition-all duration-500"
+                  className="h-full rounded-full bg-[#126ae2] transition-all duration-500"
                   style={{ width: `${progressoPilares.cp.pct}%` }}
                 />
               </div>
               <span className="text-[10px] theme-text-secondary block">
                 Competências Pessoais
               </span>
-            </button>
+            </div>
 
-            <button
-              type="button"
-              onClick={() => setSecaoAtiva('horas')}
-              className="theme-muted border rounded-xl p-3 text-left space-y-1.5 hover:border-purple-500 transition cursor-pointer"
-            >
+            <div className="theme-muted border rounded-xl p-3 text-left space-y-1.5">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-extrabold text-purple-600 dark:text-purple-400">Trilha</span>
+                <span className="font-extrabold theme-accent-text">Trilha</span>
                 <span className="font-bold">
                   {progressoPilares.trilha.atual}/{progressoPilares.trilha.meta}h (
                   {progressoPilares.trilha.pct}%)
@@ -444,14 +413,14 @@ export default function UserProfilePage({
               </div>
               <div className="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
                 <div
-                  className="h-full rounded-full bg-purple-500 transition-all duration-500"
+                  className="h-full rounded-full bg-[#126ae2] transition-all duration-500"
                   style={{ width: `${progressoPilares.trilha.pct}%` }}
                 />
               </div>
               <span className="text-[10px] theme-text-secondary block">
                 Trilhas de Especialização
               </span>
-            </button>
+            </div>
           </div>
         </section>
       </div>
@@ -537,16 +506,6 @@ export default function UserProfilePage({
                   Acompanhe suas metas curriculares e ajuste manualmente as horas já validadas e o CRS do semestre.
                 </p>
               </div>
-
-              <div className="flex flex-wrap gap-2">
-                <button
-                  type="button"
-                  onClick={() => onNavigate('dashboard')}
-                  className="px-3.5 py-2 rounded-xl text-xs font-bold theme-badge-soft hover:opacity-90 transition cursor-pointer"
-                >
-                  Gerenciar Aulas &amp; Provas →
-                </button>
-              </div>
             </div>
 
             <form onSubmit={handleSalvarTotaisHorasECrs} className="space-y-4">
@@ -587,7 +546,7 @@ export default function UserProfilePage({
                 {/* CP */}
                 <div className="theme-muted border rounded-2xl p-4 space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-extrabold uppercase text-emerald-600 dark:text-emerald-400">
+                    <span className="text-xs font-extrabold uppercase theme-accent-text">
                       CP
                     </span>
                     <span className="text-xs font-bold">{progressoPilares.cp.pct}%</span>
@@ -620,7 +579,7 @@ export default function UserProfilePage({
                 {/* Trilha */}
                 <div className="theme-muted border rounded-2xl p-4 space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-extrabold uppercase text-purple-600 dark:text-purple-400">
+                    <span className="text-xs font-extrabold uppercase theme-accent-text">
                       Trilha
                     </span>
                     <span className="text-xs font-bold">{progressoPilares.trilha.pct}%</span>
@@ -713,7 +672,7 @@ export default function UserProfilePage({
             </h2>
             <p className="text-xs sm:text-sm theme-text-secondary mt-1">
               Se você alterar seu <strong>e-mail</strong> ou <strong>matrícula</strong>, já poderá
-              usá-los imediatamente no próximo login!
+              usá-los no seu próximo login!
             </p>
           </div>
 

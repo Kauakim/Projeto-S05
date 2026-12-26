@@ -136,8 +136,7 @@ export default function NoticiasPage({
               Notícias do Inatel
             </h1>
             <p className="text-sm theme-text-secondary max-w-2xl">
-              Acompanhe as últimas reportagens oficiais de pesquisa, inovação, eventos e conquistas
-              acadêmicas diretamente do Portal Inatel, com resumo automático em tópicos.
+              Acompanhe as últimas reportagens diretamente do Portal Inatel, resumidas automaticamente.
             </p>
           </div>
 
@@ -171,7 +170,7 @@ export default function NoticiasPage({
         <div className="theme-surface border rounded-2xl p-4 sm:p-5 shadow-xs space-y-4">
           <div>
             <label className="text-[11px] font-bold uppercase tracking-wider theme-text-secondary block mb-1">
-              Pesquisar notícias do Portal Inatel
+              Pesquisar notícias
             </label>
             <input
               type="text"

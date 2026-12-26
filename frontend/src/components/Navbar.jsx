@@ -119,9 +119,7 @@ export default function Navbar({
                     aria-label={t.label}
                     className={`h-7 w-7 rounded-lg transition cursor-pointer flex items-center justify-center shrink-0 ${
                       selected
-                        ? t.id === 'inatel'
-                          ? 'bg-white text-amber-500 shadow-xs'
-                          : 'bg-white text-slate-900 shadow-xs'
+                        ? 'bg-white text-slate-900 shadow-xs'
                         : 'text-white/75 hover:text-white'
                     }`}
                   >

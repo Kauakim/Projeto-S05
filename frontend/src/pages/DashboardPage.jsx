@@ -619,7 +619,7 @@ export default function DashboardPage({
             </div>
             <div className="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
               <div
-                className="h-full rounded-full bg-blue-600 transition-all duration-500"
+                className="h-full rounded-full bg-[#126ae2] transition-all duration-500"
                 style={{
                   width: `${Math.min(100, Math.max(5, Number(usuario?.crs || 86.4)))}%`,
                 }}
@@ -651,7 +651,7 @@ export default function DashboardPage({
             </div>
             <div className="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
               <div
-                className="h-full rounded-full bg-indigo-500 transition-all duration-500"
+                className="h-full rounded-full bg-[#126ae2] transition-all duration-500"
                 style={{
                   width: `${Math.min(100, Math.max(5, Math.round((horasAc / metaAc) * 100)))}%`,
                 }}
@@ -683,7 +683,7 @@ export default function DashboardPage({
             </div>
             <div className="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
               <div
-                className="h-full rounded-full bg-emerald-500 transition-all duration-500"
+                className="h-full rounded-full bg-[#126ae2] transition-all duration-500"
                 style={{
                   width: `${Math.min(100, Math.max(5, Math.round((horasCp / metaCp) * 100)))}%`,
                 }}
@@ -715,7 +715,7 @@ export default function DashboardPage({
             </div>
             <div className="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
               <div
-                className="h-full rounded-full bg-purple-500 transition-all duration-500"
+                className="h-full rounded-full bg-[#126ae2] transition-all duration-500"
                 style={{
                   width: `${Math.min(100, Math.max(5, Math.round((horasTrilha / metaTrilha) * 100)))}%`,
                 }}
@@ -798,7 +798,7 @@ export default function DashboardPage({
               return (
                 <article
                   key={aula.id}
-                  className="theme-surface border border-l-4 theme-accent-border rounded-2xl p-5 shadow-xs flex flex-col justify-between gap-4 hover:shadow-md transition"
+                  className="theme-surface border rounded-2xl p-5 shadow-xs flex flex-col justify-between gap-4 hover:shadow-md transition"
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -956,7 +956,7 @@ export default function DashboardPage({
                   </span>
                 </h2>
                 <p className="text-xs theme-text-secondary mt-0.5">
-                  Altere turma, múltiplos dias e horários semanais, provas já realizadas e notas obtidas (0 a 100).
+                  Altere turmas, dias e horários semanais, provas já realizadas e notas obtidas.
                 </p>
               </div>
               <button
@@ -1035,7 +1035,7 @@ export default function DashboardPage({
                         <span>Dias &amp; Horários Semanais da Turma</span>
                       </h4>
                       <p className="text-[11px] theme-text-secondary">
-                        Adicione todos os dias e horários em que você tem aula desta disciplina (ex: 2x ou 3x na semana).
+                        Adicione todos os dias e horários em que você tem aula desta disciplina.
                       </p>
                     </div>
 
@@ -1123,10 +1123,10 @@ export default function DashboardPage({
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <div>
                     <h3 className="text-sm font-extrabold">
-                      Provas Já Feitas, Trabalhos &amp; Próximas Avaliações
+                      Provas, Trabalhos &amp; Avaliações
                     </h3>
                     <p className="text-xs theme-text-secondary">
-                      Marque &ldquo;Já feita&rdquo; para informar a nota obtida (0 a 100) ou deixe como agendada.
+                      Marque como &ldquo;Concluída&rdquo; para informar a nota obtida ou deixe como agendada.
                     </p>
                   </div>
 
@@ -1203,7 +1203,7 @@ export default function DashboardPage({
                             }
                             className="w-full theme-muted border rounded-lg px-2 py-1.5 text-xs font-semibold"
                           >
-                            <option value="feita">✓ Já feita</option>
+                            <option value="feita">✓ Concluída</option>
                             <option value="agendada">Agendada</option>
                           </select>
                         </div>
@@ -1245,7 +1245,7 @@ export default function DashboardPage({
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end pt-1">
                 <div className="sm:col-span-4">
                   <div className="flex items-center justify-between mb-1">
-                    <label className="text-xs font-bold">Nota Atual / Final (0 a 100)</label>
+                    <label className="text-xs font-bold">Nota Atual</label>
                     {mediaCalculadaModal !== null && (
                       <button
                         type="button"
@@ -1409,7 +1409,7 @@ export default function DashboardPage({
                 </div>
 
                 <div className="theme-muted border rounded-xl p-3.5 space-y-2">
-                  <span className="text-xs font-extrabold uppercase text-emerald-600 dark:text-emerald-400 block">
+                  <span className="text-xs font-extrabold uppercase theme-accent-text block">
                     CP
                   </span>
                   <div>
@@ -1436,7 +1436,7 @@ export default function DashboardPage({
                 </div>
 
                 <div className="theme-muted border rounded-xl p-3.5 space-y-2">
-                  <span className="text-xs font-extrabold uppercase text-purple-600 dark:text-purple-400 block">
+                  <span className="text-xs font-extrabold uppercase theme-accent-text block">
                     Trilha
                   </span>
                   <div>

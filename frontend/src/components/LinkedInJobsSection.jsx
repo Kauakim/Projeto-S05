@@ -88,18 +88,8 @@ export default function LinkedInJobsSection({
           <div>
             <h2 className="text-lg font-extrabold flex items-center gap-2">
               <Icon name="link" className="w-5 h-5 theme-accent-text" />
-              Busca em Tempo Real no LinkedIn (de acordo com sua Área)
+              Busca em Tempo Real no LinkedIn
             </h2>
-          </div>
-
-          <div className="flex items-center gap-2 shrink-0">
-            <button
-              type="button"
-              onClick={onIrParaAnalisePerfil}
-              className="px-3 py-2 rounded-xl text-xs font-bold theme-badge-soft hover:opacity-90 cursor-pointer"
-            >
-              {analiseLinkedIn ? 'Ver meu Perfil Analisado' : 'Analisar meu LinkedIn'}
-            </button>
           </div>
         </div>
 
@@ -107,7 +97,7 @@ export default function LinkedInJobsSection({
         {sugestoesArea.length > 0 && (
           <div className="space-y-1.5">
             <span className="text-[11px] font-bold uppercase tracking-wider theme-text-secondary block">
-              Suas áreas &amp; skills (clique para buscar no LinkedIn):
+              Área desejada:
             </span>
             <div className="flex flex-wrap gap-1.5">
               {sugestoesArea.map((area) => {
@@ -159,7 +149,7 @@ export default function LinkedInJobsSection({
 
           <div className="md:col-span-4">
             <label className="text-[11px] font-bold uppercase tracking-wider theme-text-secondary block mb-1">
-              Localidade no LinkedIn
+              Local
             </label>
             <select
               value={localizacao}

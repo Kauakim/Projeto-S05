@@ -51,6 +51,52 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+@layer base {
+  html,
+  body {
+    cursor: default;
+  }
+
+  /* Elementos clicáveis usam cursor pointer */
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  input[type="submit"]:not(:disabled),
+  input[type="button"]:not(:disabled),
+  input[type="reset"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  label[for],
+  label:has(input[type="checkbox"]:not(:disabled)),
+  label:has(input[type="radio"]:not(:disabled)) {
+    cursor: pointer;
+  }
+
+  /* Apenas campos editáveis de texto usam cursor de inserção */
+  input[type="text"]:not(:disabled):not([readonly]),
+  input[type="email"]:not(:disabled):not([readonly]),
+  input[type="password"]:not(:disabled):not([readonly]),
+  input[type="search"]:not(:disabled):not([readonly]),
+  input[type="url"]:not(:disabled):not([readonly]),
+  input[type="tel"]:not(:disabled):not([readonly]),
+  input[type="number"]:not(:disabled):not([readonly]),
+  input:not([type]):not(:disabled):not([readonly]),
+  textarea:not(:disabled):not([readonly]),
+  [contenteditable="true"] {
+    cursor: text;
+  }
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+  cursor: not-allowed;
+}
+
 .theme-surface {
   background-color: var(--bg-surface);
   border-color: var(--border-subtle);

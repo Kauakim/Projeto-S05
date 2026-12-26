@@ -122,12 +122,12 @@ export default function LoginPage({ onLoginSuccess, theme, onChangeTheme }) {
           </div>
 
           <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight">
-            Sua vida acadêmica e carreira conectadas em um só lugar.
+            Sua nova plataforma do INATEL.
           </h1>
 
           <p className="text-sm sm:text-base text-sky-100/90 leading-relaxed">
             Acesse sua grade horária, acompanhe notas e provas, valide suas horas de AC, CP e Trilha
-            e busque vagas no LinkedIn alinhadas à sua área.
+            e busque vagas no LinkedIn alinhadas aos seus interesses.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3 pt-2">
@@ -137,7 +137,7 @@ export default function LoginPage({ onLoginSuccess, theme, onChangeTheme }) {
               </div>
               <div>
                 <p className="text-xs font-bold">Grade, Faltas &amp; Avaliações</p>
-                <p className="text-[11px] text-white/75">Alertas de provas e desempenho em tempo real</p>
+                <p className="text-[11px] text-white/75">Alertas de provas e desempenho</p>
               </div>
             </div>
 
@@ -162,10 +162,6 @@ export default function LoginPage({ onLoginSuccess, theme, onChangeTheme }) {
             </div>
           </div>
         </div>
-
-        <p className="text-xs text-white/65">
-          © 2026 Instituto Nacional de Telecomunicações — Projeto S05 (Interface Homem-Máquina)
-        </p>
       </div>
 
       {/* ==========================================
